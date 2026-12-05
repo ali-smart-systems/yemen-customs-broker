@@ -1,26 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#1D3E7A"/>
-      <stop offset="1" stop-color="#07132C"/>
+      <stop stop-color="#193C34"/>
+      <stop offset="1" stop-color="#091714"/>
     </linearGradient>
     <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#173A6E"/>
-      <stop offset="1" stop-color="#0B1B3A"/>
+      <stop stop-color="#15352E"/>
+      <stop offset="1" stop-color="#0B1E1A"/>
     </linearGradient>
-    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#FF9C54"/>
-      <stop offset="1" stop-color="#E86B1A"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F0CE86"/>
+      <stop offset="1" stop-color="#C99A45"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="760" fill="url(#sky)"/>
-  <circle cx="920" cy="150" r="82" fill="#E86B1A" opacity=".16"/>
-  <path d="M0 385 160 330 300 365 440 300 590 365 760 300 930 355 1080 300 1200 340V500H0V385Z" fill="#E86B1A" opacity=".08"/>
+  <circle cx="920" cy="150" r="82" fill="#C99A45" opacity=".16"/>
+  <path d="M0 385 160 330 300 365 440 300 590 365 760 300 930 355 1080 300 1200 340V500H0V385Z" fill="#C99A45" opacity=".08"/>
   <path d="M0 470H1200V760H0V470Z" fill="url(#sea)"/>
-  <path d="M0 550c130-28 220 28 350 0s220-28 350 0 220 28 350 0 100-8 150 0" stroke="#7DD3FC" stroke-width="3" opacity=".24"/>
-  <path d="M0 620c130-28 220 28 350 0s220-28 350 0 220 28 350 0 100-8 150 0" stroke="#7DD3FC" stroke-width="3" opacity=".18"/>
-  <!-- cranes -->
-  <g stroke="#E86B1A" stroke-width="13" stroke-linecap="square" stroke-linejoin="round">
+  <path d="M0 550c130-28 220 28 350 0s220-28 350 0 220 28 350 0 100-8 150 0" stroke="#5EE0B2" stroke-width="3" opacity=".2"/>
+  <path d="M0 620c130-28 220 28 350 0s220-28 350 0 220 28 350 0 100-8 150 0" stroke="#5EE0B2" stroke-width="3" opacity=".15"/>
+  <g stroke="#C99A45" stroke-width="13" stroke-linecap="square" stroke-linejoin="round">
     <path d="M140 480V130H420"/>
     <path d="M140 150 70 480"/>
     <path d="M140 130 420 130 370 165"/>
@@ -34,29 +33,17 @@
     <path d="M600 310H800"/>
     <path d="M600 480H890"/>
   </g>
-  <g stroke="#FF9C54" stroke-width="5" opacity=".7">
-    <path d="M70 480 140 130 210 480"/>
-    <path d="M540 480 600 190 660 480"/>
-  </g>
-  <!-- containers -->
   <g>
-    <rect x="120" y="390" width="170" height="90" rx="3" fill="#BD4C08"/>
-    <path d="M145 395V475M170 395V475M195 395V475M220 395V475M245 395V475M270 395V475" stroke="#7A2E04" stroke-width="4" opacity=".6"/>
-    <rect x="300" y="350" width="190" height="130" rx="3" fill="#E86B1A"/>
-    <path d="M328 355V475M356 355V475M384 355V475M412 355V475M440 355V475M468 355V475" stroke="#9A3B06" stroke-width="4" opacity=".55"/>
-    <rect x="500" y="405" width="165" height="75" rx="3" fill="#295299"/>
-    <path d="M525 410V475M550 410V475M575 410V475M600 410V475M625 410V475M650 410V475" stroke="#122954" stroke-width="4" opacity=".65"/>
+    <rect x="120" y="390" width="170" height="90" rx="3" fill="#9A7024"/>
+    <rect x="300" y="350" width="190" height="130" rx="3" fill="#C99A45"/>
+    <rect x="500" y="405" width="165" height="75" rx="3" fill="#23574A"/>
   </g>
-  <!-- ship -->
-  <path d="M120 500H1020L930 610H280L120 500Z" fill="#0B1B3A" stroke="#FF9C54" stroke-width="5"/>
-  <path d="M210 525H970L900 590H290L210 525Z" fill="#17346D"/>
+  <path d="M120 500H1020L930 610H280L120 500Z" fill="#0B1E1A" stroke="#E5BC6E" stroke-width="5"/>
+  <path d="M210 525H970L900 590H290L210 525Z" fill="#173830"/>
   <g>
-    <rect x="360" y="420" width="130" height="72" fill="#E86B1A"/>
-    <rect x="495" y="420" width="130" height="72" fill="#295299"/>
-    <rect x="630" y="420" width="130" height="72" fill="#BD4C08"/>
-    <rect x="765" y="420" width="130" height="72" fill="#FF9C54"/>
-    <path d="M390 425V488M420 425V488M450 425V488M525 425V488M555 425V488M585 425V488M660 425V488M690 425V488M720 425V488M795 425V488M825 425V488M855 425V488" stroke="#07132C" stroke-width="3" opacity=".35"/>
+    <rect x="360" y="420" width="130" height="72" fill="#C99A45"/>
+    <rect x="495" y="420" width="130" height="72" fill="#23574A"/>
+    <rect x="630" y="420" width="130" height="72" fill="#9A7024"/>
+    <rect x="765" y="420" width="130" height="72" fill="#E5BC6E"/>
   </g>
-  <path d="M840 610c80 20 140 20 220 0" stroke="#FF9C54" stroke-width="5" opacity=".55"/>
-  <path d="M0 690c140-30 250 30 390 0s250-30 390 0 250 30 420 0" stroke="#7DD3FC" stroke-width="3" opacity=".2"/>
 </svg>

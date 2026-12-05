@@ -13,7 +13,7 @@ function buildWhatsAppUrl(message: string) {
 }
 
 /* ===========================
-   Reusable Inline Icons
+   Minimalist Architectural Icons
 =========================== */
 
 function ShipIcon() {
@@ -36,15 +36,6 @@ function TruckIcon() {
   );
 }
 
-function PinIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z" />
-      <circle cx="12" cy="10" r="2.5" />
-    </svg>
-  );
-}
-
 function DocumentIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -63,11 +54,54 @@ function ShieldIcon() {
   );
 }
 
-function CheckCircleIcon() {
+function LayersIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m12 2 9 5-9 5-9-5 9-5Z" />
+      <path d="m3 12 9 5 9-5" />
+      <path d="m3 17 9 5 9-5" />
+    </svg>
+  );
+}
+
+function CompassIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9.5" />
+      <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" />
+    </svg>
+  );
+}
+
+function PinIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </svg>
+  );
+}
+
+function CheckIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M20 6 9 17l-5-5" />
+    </svg>
+  );
+}
+
+function ChevronDownIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="9.5" />
-      <path d="m8.5 12.3 2.3 2.3 4.8-5" />
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  );
+}
+
+function ArrowLeftIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M19 12H5M11 6l-6 6 6 6" />
     </svg>
   );
 }
@@ -81,10 +115,10 @@ function WhatsAppIcon() {
   );
 }
 
-function ArrowLeftIcon() {
+function PhoneIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M19 12H5M11 6l-6 6 6 6" />
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z" />
     </svg>
   );
 }
@@ -105,54 +139,42 @@ function CloseIcon() {
   );
 }
 
-function PhoneIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z" />
-    </svg>
-  );
-}
-
 /* ===========================
-   1. Adaptive Glass Header
+   1. Al-Jumaili Executive Header
 =========================== */
 
-const NAV_LINKS = [
+const NAV_ITEMS = [
   { href: "#home", id: "home", label: "الرئيسية" },
   { href: "#services", id: "services", label: "الخدمات" },
-  { href: "#about", id: "about", label: "عن المكتب" },
-  { href: "#locations", id: "locations", label: "الموانئ والمراكز" },
-  { href: "#process", id: "process", label: "خطوات التخليص" },
-  { href: "#contact", id: "contact", label: "اتصل بنا" },
+  { href: "#ports", id: "ports", label: "المنافذ والموانئ" },
+  { href: "#workflow", id: "workflow", label: "آلية التخليص" },
+  { href: "#about", id: "about", label: "مكتب الجميلي" },
+  { href: "#faq", id: "faq", label: "الأسئلة الشائعة" },
+  { href: "#contact", id: "contact", label: "طلب تخليص" },
 ];
 
-export function HeaderNav() {
+export function AlJumailiHeader() {
   const [scrolled, setScrolled] = useState(false);
-  const [activeId, setActiveId] = useState("home");
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => {
-      setScrolled(window.scrollY > 24);
-    };
+    const onScroll = () => setScrolled(window.scrollY > 18);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
 
-    const sectionIds = NAV_LINKS.map((l) => l.id);
-    const elements = sectionIds
-      .map((id) => document.getElementById(id))
-      .filter((el): el is HTMLElement => Boolean(el));
+    const elements = NAV_ITEMS.map((i) => document.getElementById(i.id)).filter(
+      (el): el is HTMLElement => Boolean(el)
+    );
 
     const observer = new IntersectionObserver(
       (entries) => {
-        const visible = entries
+        const top = entries
           .filter((e) => e.isIntersecting)
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target.id) {
-          setActiveId(visible[0].target.id);
-        }
+        if (top[0]?.target.id) setActiveSection(top[0].target.id);
       },
-      { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35, 0.6] }
+      { rootMargin: "-22% 0px -58% 0px", threshold: [0.1, 0.35, 0.6] }
     );
 
     elements.forEach((el) => observer.observe(el));
@@ -164,118 +186,113 @@ export function HeaderNav() {
   }, []);
 
   useEffect(() => {
-    if (!menuOpen) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setMenuOpen(false);
+    if (!mobileOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileOpen(false);
     };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [menuOpen]);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileOpen]);
 
   return (
-    <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
-      <div className="container header-inner">
-        <a href="#home" className="brand" aria-label="Yemen Customs Broker">
-          <div className="brand-mark">
+    <header className={`aj-header ${scrolled ? "is-scrolled" : ""}`}>
+      <div className="aj-container aj-header-bar">
+        <a href="#home" className="aj-brand" aria-label="مكتب الجميلي للتخليص الجمركي">
+          <div className="aj-brand-seal">
             <Image
               src="/icons/logo.svg"
-              alt="شعار Yemen Customs Broker"
-              width={46}
-              height={46}
+              alt="شعار مكتب الجميلي للتخليص الجمركي"
+              width={44}
+              height={44}
               priority
             />
           </div>
-          <span>
-            <span className="brand-title">YEMEN BROKER</span>
-            <span className="brand-subtitle">CUSTOMS BROKERAGE • YEMEN</span>
-          </span>
+          <div className="aj-brand-text">
+            <span className="aj-brand-ar">مكتب الجميلي</span>
+            <span className="aj-brand-en">AL-JUMAILI CUSTOMS OFFICE</span>
+          </div>
         </a>
 
-        <nav className="main-nav" aria-label="القائمة الرئيسية">
-          {NAV_LINKS.map((item) => (
+        <nav className="aj-nav" aria-label="التنقل الرئيسي">
+          {NAV_ITEMS.map((item) => (
             <a
               key={item.id}
               href={item.href}
-              className={activeId === item.id ? "is-active" : ""}
+              className={activeSection === item.id ? "is-active" : ""}
             >
               {item.label}
             </a>
           ))}
         </nav>
 
-        <div className="header-actions">
-          <a
-            className="btn btn-gold header-cta"
-            href={buildWhatsAppUrl(
-              "السلام عليكم مكتب Yemen Customs Broker، أرغب في التواصل مع المخلص الجمركي."
-            )}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <WhatsAppIcon />
-            استشارة مخلص جمركي
+        <div className="aj-header-actions">
+          <a href={TELEPHONE} className="aj-hotline-chip" dir="ltr">
+            <PhoneIcon />
+            <span>{PHONE_DISPLAY}</span>
           </a>
 
           <a
-            className="btn btn-gold mobile-contact"
             href={buildWhatsAppUrl(
-              "السلام عليكم مكتب Yemen Customs Broker، أرغب في التواصل مع المخلص الجمركي."
+              "السلام عليكم مكتب الجميلي للتخليص الجمركي، أرغب في الاستفسار عن خدمة تخليص جمركي."
             )}
             target="_blank"
             rel="noreferrer"
+            className="aj-btn aj-btn-emerald aj-header-wa"
           >
-            تواصل الآن
+            <WhatsAppIcon />
+            <span>واتساب مباشر</span>
           </a>
 
           <button
             type="button"
-            className="mobile-menu-toggle"
-            aria-label={menuOpen ? "إغلاق القائمة" : "فتح القائمة"}
-            aria-expanded={menuOpen}
-            onClick={() => setMenuOpen((prev) => !prev)}
+            className="aj-menu-btn"
+            aria-label={mobileOpen ? "إغلاق القائمة" : "فتح القائمة"}
+            aria-expanded={mobileOpen}
+            onClick={() => setMobileOpen((v) => !v)}
           >
-            {menuOpen ? <CloseIcon /> : <MenuIcon />}
+            {mobileOpen ? <CloseIcon /> : <MenuIcon />}
           </button>
         </div>
       </div>
 
       {/* Mobile Drawer */}
-      <div className={`mobile-drawer ${menuOpen ? "is-open" : ""}`} aria-hidden={!menuOpen}>
-        <div className="container mobile-drawer-inner">
-          <nav className="mobile-nav-links" aria-label="القائمة الجانبية">
-            {NAV_LINKS.map((item) => (
+      <div className={`aj-drawer ${mobileOpen ? "is-open" : ""}`} aria-hidden={!mobileOpen}>
+        <div className="aj-container aj-drawer-body">
+          <nav className="aj-drawer-links" aria-label="قائمة الجوال">
+            {NAV_ITEMS.map((item) => (
               <a
                 key={item.id}
                 href={item.href}
-                className={activeId === item.id ? "is-active" : ""}
-                onClick={() => setMenuOpen(false)}
+                className={activeSection === item.id ? "is-active" : ""}
+                onClick={() => setMobileOpen(false)}
               >
                 <span>{item.label}</span>
                 <ArrowLeftIcon />
               </a>
             ))}
           </nav>
-          <div className="mobile-drawer-footer">
+
+          <div className="aj-drawer-cta">
             <a
-              className="btn btn-gold"
               href={buildWhatsAppUrl(
-                "السلام عليكم مكتب Yemen Customs Broker، أرغب في طلب خدمة تخليص جمركي."
+                "السلام عليكم مكتب الجميلي للتخليص الجمركي، أود التواصل مع المخلص الجمركي."
               )}
               target="_blank"
               rel="noreferrer"
-              onClick={() => setMenuOpen(false)}
+              className="aj-btn aj-btn-emerald"
+              onClick={() => setMobileOpen(false)}
             >
               <WhatsAppIcon />
-              واتساب المخلص
+              <span>محادثة واتساب</span>
             </a>
             <a
-              className="btn btn-outline-dark"
               href={TELEPHONE}
               dir="ltr"
-              onClick={() => setMenuOpen(false)}
+              className="aj-btn aj-btn-outline"
+              onClick={() => setMobileOpen(false)}
             >
               <PhoneIcon />
-              {PHONE_DISPLAY}
+              <span>{PHONE_DISPLAY}</span>
             </a>
           </div>
         </div>
@@ -285,745 +302,223 @@ export function HeaderNav() {
 }
 
 /* ===========================
-   2. Hero Live Customs Console
+   2. Interactive Tabbed Services & Cargo Matrix
 =========================== */
 
-type ClearanceScenario = {
+type ServiceCategory = "all" | "clearance" | "maritime" | "advisory";
+
+type ServiceItem = {
   id: string;
-  label: string;
-  portName: string;
-  mode: "بحري" | "بري";
-  declarationId: string;
-  cargoSpec: string;
-  origin: string;
-  destination: string;
-  progress: number;
-  activeStage: number;
-  statusText: string;
-  stages: { title: string; meta: string }[];
+  code: string;
+  category: Exclude<ServiceCategory, "all">;
+  badge: string;
+  title: string;
+  summary: string;
+  bullets: string[];
+  featured?: boolean;
 };
 
-const CLEARANCE_SCENARIOS: ClearanceScenario[] = [
+const SERVICES_LIST: ServiceItem[] = [
   {
-    id: "hodeidah",
-    label: "ميناء الحديدة",
-    portName: "ميناء الحديدة البحري",
-    mode: "بحري",
-    declarationId: "YCB-HDH-5104",
-    cargoSpec: "حاوية 40 قدم مرتفعة (40HC)",
-    origin: "ميناء الحديدة",
-    destination: "مستودع العميل • ذمار",
-    progress: 78,
-    activeStage: 2,
-    statusText: "قيد الترسيم والمعاينة الميدانية",
-    stages: [
-      { title: "استلام بوليصة الشحن والفاتورة", meta: "مكتمل" },
-      { title: "تصنيف البنود وتدقيق الملف", meta: "مكتمل" },
-      { title: "المعاينة والترسيم في الميناء", meta: "قيد الإجراء" },
-      { title: "إصدار إذن الخروج والتسليم", meta: "المرحلة القادمة" },
-    ],
+    id: "full-clearance",
+    code: "01",
+    category: "clearance",
+    badge: "التخليص والبيان الجمركي",
+    title: "إعداد البيان الجمركي والتخليص الشامل للبضائع",
+    summary:
+      "يتولى مكتب الجميلي تمثيل التجار والمستوردين في تنظيم وتقديم البيان الجمركي، وإنهاء المعاينة والترسيم وسداد الرسوم الجمركية حتى إصدار إذن الفسح النظامي بأسرع وقت.",
+    bullets: ["تنظيم البيان الجمركي بدقة", "متابعة معاملات جمركية ميدانياً", "تخليص بضائع استيراد وتصدير اليمن"],
+    featured: true,
   },
   {
-    id: "afar",
-    label: "جمارك عفار",
-    portName: "مركز جمارك عفار",
-    mode: "بري",
-    declarationId: "YCB-AFR-3278",
-    cargoSpec: "شحنة تجارية • نقل ثقيل بري",
-    origin: "مسار الدخول البري",
-    destination: "مركز جمارك عفار",
-    progress: 92,
-    activeStage: 3,
-    statusText: "تم الترسيم وجاهز لإذن الفسح",
-    stages: [
-      { title: "فتح ملف الوساطة ومطابقة الأوراق", meta: "مكتمل" },
-      { title: "تقديم البيان الجمركي للمركز", meta: "مكتمل" },
-      { title: "اعتماد المعاينة والرسوم", meta: "مكتمل" },
-      { title: "إصدار إذن الفسح وإشعار العميل", meta: "جارٍ التأكيد" },
-    ],
+    id: "containers-maritime",
+    code: "02",
+    category: "maritime",
+    badge: "الموانئ والحاويات",
+    title: "تخليص حاويات ميناء الحديدة وتنسيق الوكيل الملاحي",
+    summary:
+      "متابعة متكاملة لإجراءات تخليص حاويات 20 قدم و40 قدم، والتنسيق المباشر مع الوكيل الملاحي لاستلام إذن التسليم وتفادي غرامات الأرضيات والتأخير في الميناء.",
+    bullets: ["تنسيق الوكيل الملاحي وإذن التسليم", "تخليص حاويات بحرية كاملة ومجمّعة", "تقليل تكاليف الأرضيات والانتظار"],
   },
   {
-    id: "dhamar",
-    label: "جمارك ذمار",
-    portName: "مركز جمارك ذمار",
-    mode: "بري",
-    declarationId: "YCB-DMR-6490",
-    cargoSpec: "بضائع استيراد عامة • طرود تجارية",
-    origin: "مكتب الوساطة • ذمار",
-    destination: "مركز جمارك ذمار",
-    progress: 54,
-    activeStage: 1,
-    statusText: "جاري الفحص المسبق للوثائق",
-    stages: [
-      { title: "تسجيل الطلب واستلام الفواتير", meta: "مكتمل" },
-      { title: "تدقيق شهادة المنشأ والمتطلبات", meta: "قيد الإجراء" },
-      { title: "إنجاز البيان والمعاينة", meta: "الخطوة التالية" },
-      { title: "الفسح الجمركي وإغلاق المعاملة", meta: "قريباً" },
-    ],
+    id: "hs-code-tariff",
+    code: "03",
+    category: "advisory",
+    badge: "التصنيف والرسوم",
+    title: "تصنيف البضائع بنظام ترميز HS Code وتقدير الرسوم الجمركية",
+    summary:
+      "دراسة دقيقة لأوصاف السلع وتحديد البند الجمركي الصحيح وفق نظام ترميز HS Code لتقدير الرسوم الجمركية والاشتراطات الرقابية قبل شحن البضاعة.",
+    bullets: ["تحديد رمز HS Code المعتمد", "حساب تقديري للرسوم الجمركية", "تجنب فروقات التثمين والغرامات"],
+  },
+  {
+    id: "land-trucks",
+    code: "04",
+    category: "clearance",
+    badge: "المنافذ البرية",
+    title: "تخليص الشاحنات والمركبات عبر المراكز الجمركية",
+    summary:
+      "إنجاز سريع لمعاملات الشاحنات البرية والبضائع العابرة عبر جمارك ذمار ومنفذ عفار ومنفذ دمت ومنفذ الراهدة وجمارك الحزم مع متابعة خط السير خطوة بخطوة.",
+    bullets: ["تخليص شاحنات وبرادات النقل", "تنسيق العبور في 5 مراكز حيوية", "تحديثات واتساب فورية للتاجر"],
+  },
+  {
+    id: "docs-audit",
+    code: "05",
+    category: "advisory",
+    badge: "تدقيق الوثائق",
+    title: "فحص ومطابقة مستندات الشحن والاستيراد قبل الوصول",
+    summary:
+      "مراجعة استباقية للفاتورة التجارية وبوليصة الشحن وقائمة التعبئة وشهادة المنشأ وتصاريح المواصفات لضمان جاهزية الملف قبل وصول الشحنة للمنفذ.",
+    bullets: ["مطابقة الفاتورة وبوليصة الشحن", "مراجعة شهادة المنشأ وقائمة التعبئة", "استيفاء متطلبات الجهات المختصة"],
+  },
+  {
+    id: "shipping-logistics",
+    code: "06",
+    category: "maritime",
+    badge: "شحن وتخليص",
+    title: "حلول شحن وتخليص متكاملة للشركات والمستوردين",
+    summary:
+      "إدارة مترابطة لعمليات الاستيراد والتصدير في اليمن من ميناء الوصول حتى تسليم الشحنة لمستودعات العميل بإشراف مخلص جمركي مخصص من مكتب الجميلي.",
+    bullets: ["ربط الميناء بالمراكز الداخلية", "إدارة ملفات المشاريع والتوريدات", "تقارير مرحلية موثقة"],
   },
 ];
 
-export function LiveCustomsTracker() {
-  const [selectedId, setSelectedId] = useState<string>(CLEARANCE_SCENARIOS[0].id);
-  const active =
-    CLEARANCE_SCENARIOS.find((s) => s.id === selectedId) ?? CLEARANCE_SCENARIOS[0];
+const CARGO_SPECIALTIES = [
+  {
+    title: "تخليص مواد غذائية",
+    detail: "استيفاء الفحوصات والتصاريح وتسريع فسح الشحنات الغذائية والاستهلاكية.",
+  },
+  {
+    title: "تخليص مواد بناء",
+    detail: "الحديد، الأسمنت، الأخشاب، السيراميك، ومستلزمات المقاولات والمشاريع.",
+  },
+  {
+    title: "تخليص معدات ثقيلة",
+    detail: "الآلات الصناعية، المولدات، خطوط الإنتاج، وقطع الغيار المتخصصة.",
+  },
+  {
+    title: "تخليص شاحنات ومركبات",
+    detail: "الشاحنات التجارية، القاطرات، ووسائل النقل عبر الميناء والمنافذ.",
+  },
+  {
+    title: "تخليص حاويات 20 / 40 قدم",
+    detail: "الحاويات الجافة والمبردة والمرتفعة (HC) مع متابعة الوكيل الملاحي.",
+  },
+  {
+    title: "بضائع تجارية واستيراد عام",
+    detail: "الملابس، الإلكترونيات، الطاقة الشمسية، وكافة الواردات التجارية.",
+  },
+];
+
+function serviceIcon(cat: Exclude<ServiceCategory, "all">) {
+  if (cat === "maritime") return <ShipIcon />;
+  if (cat === "advisory") return <CompassIcon />;
+  return <DocumentIcon />;
+}
+
+export function ServiceCatalogMatrix() {
+  const [tab, setTab] = useState<ServiceCategory>("all");
+
+  const visibleServices =
+    tab === "all" ? SERVICES_LIST : SERVICES_LIST.filter((s) => s.category === tab);
 
   return (
-    <aside className="hero-console" aria-label="عرض تفاعلي لمراحل الوساطة والتخليص الجمركي">
-      <div className="console-glow" aria-hidden="true" />
-
-      <div className="console-header">
-        <div className="console-live-pill">
-          <span className="pulse-dot" />
-          <span>لوحة متابعة مسار المعاملة</span>
-        </div>
-        <span className="console-code" dir="ltr">
-          {active.declarationId}
-        </span>
-      </div>
-
-      {/* Route Switcher Tabs */}
-      <div className="console-tabs" role="tablist" aria-label="اختر منفذ التخليص">
-        {CLEARANCE_SCENARIOS.map((item) => (
+    <div className="aj-services-wrap">
+      <div className="aj-tabs-bar" role="tablist" aria-label="تصنيف خدمات مكتب الجميلي">
+        {[
+          { id: "all" as const, label: "كافة الخدمات", count: 6 },
+          { id: "clearance" as const, label: "التخليص والبيان الجمركي", count: 2 },
+          { id: "maritime" as const, label: "الحاويات والوكيل الملاحي", count: 2 },
+          { id: "advisory" as const, label: "HS Code والرسوم والوثائق", count: 2 },
+        ].map((item) => (
           <button
             key={item.id}
             type="button"
             role="tab"
-            aria-selected={item.id === active.id}
-            className={`console-tab ${item.id === active.id ? "is-active" : ""}`}
-            onClick={() => setSelectedId(item.id)}
+            aria-selected={tab === item.id}
+            className={`aj-tab-btn ${tab === item.id ? "is-active" : ""}`}
+            onClick={() => setTab(item.id)}
           >
-            <span className="console-tab-icon">
-              {item.mode === "بحري" ? <ShipIcon /> : <TruckIcon />}
-            </span>
             <span>{item.label}</span>
+            <span className="aj-tab-count" dir="ltr">
+              {item.count}
+            </span>
           </button>
         ))}
       </div>
 
-      {/* Visual Container & Corridor Telemetry */}
-      <div className="console-shipment-card">
-        <div className="console-shipment-top">
-          <div>
-            <span className="console-mini-label">نقطة التخليص الجمركي</span>
-            <strong>{active.portName}</strong>
-          </div>
-          <span className={`console-mode-badge ${active.mode === "بحري" ? "is-sea" : "is-land"}`}>
-            ملف {active.mode}
-          </span>
-        </div>
-
-        <div className="console-route-visual">
-          <div className="route-endpoint">
-            <span className="route-dot is-done" />
-            <span>{active.origin}</span>
-          </div>
-
-          <div className="route-track" aria-hidden="true">
-            <div
-              className="route-track-fill"
-              style={{ width: `${active.progress}%` }}
-            />
-            <span
-              className="route-vessel-marker"
-              style={{ insetInlineStart: `calc(${active.progress}% - 14px)` }}
-            >
-              {active.mode === "بحري" ? <ShipIcon /> : <TruckIcon />}
-            </span>
-          </div>
-
-          <div className="route-endpoint is-end">
-            <span className="route-dot" />
-            <span>{active.destination}</span>
-          </div>
-        </div>
-
-        <div className="console-meta-row">
-          <span className="console-spec">{active.cargoSpec}</span>
-          <span className="console-percent" dir="ltr">
-            {active.progress}%
-          </span>
-        </div>
-      </div>
-
-      {/* Live Clearance Stages */}
-      <div className="console-stages" role="list">
-        {active.stages.map((stage, idx) => {
-          const state =
-            idx < active.activeStage
-              ? "done"
-              : idx === active.activeStage
-                ? "active"
-                : "pending";
-          return (
-            <div key={stage.title} className={`console-stage is-${state}`} role="listitem">
-              <div className="stage-indicator">
-                {state === "done" ? (
-                  <CheckCircleIcon />
-                ) : (
-                  <span className="stage-num">{idx + 1}</span>
-                )}
-              </div>
-              <div className="stage-copy">
-                <strong>{stage.title}</strong>
-                <span>{stage.meta}</span>
-              </div>
-            </div>
-          );
-        })}
-      </div>
-
-      <div className="console-footer">
-        <div className="console-status">
-          <span className="status-label">حالة المسار النموذجي:</span>
-          <strong>{active.statusText}</strong>
-        </div>
-        <a
-          className="console-cta"
-          href={buildWhatsAppUrl(
-            `السلام عليكم مكتب Yemen Customs Broker، أرغب في الاستفسار عن التخليص عبر ${active.portName} لشحنة (${active.cargoSpec}).`
-          )}
-          target="_blank"
-          rel="noreferrer"
-        >
-          <span>اطلب تقييم</span>
-          <ArrowLeftIcon />
-        </a>
-      </div>
-    </aside>
-  );
-}
-
-/* ===========================
-   3. Ports & Customs Centers Network
-=========================== */
-
-type CustomsLocation = {
-  id: string;
-  name: string;
-  type: "ميناء بحري" | "مركز جمركي";
-  corridor: string;
-  description: string;
-  capabilities: string[];
-  coords: { x: number; y: number };
-  featured?: boolean;
-};
-
-const LOCATIONS: CustomsLocation[] = [
-  {
-    id: "hodeidah",
-    name: "ميناء الحديدة",
-    type: "ميناء بحري",
-    corridor: "البوابة البحرية الغربية • البحر الأحمر",
-    description:
-      "وساطة وتخليص شامل للحاويات والشحنات البحرية الواردة عبر الميناء، من مطابقة البوليصة حتى إنهاء الترسيم وإخراج البضاعة.",
-    capabilities: ["تخليص حاويات 20/40 قدم", "البضائع العامة والسلع", "مراجعة قبل الرسو"],
-    coords: { x: 185, y: 150 },
-    featured: true,
-  },
-  {
-    id: "dhamar",
-    name: "جمارك ذمار",
-    type: "مركز جمركي",
-    corridor: "المقر المركزي • قلب المرتفعات الوسطى",
-    description:
-      "مركز عمليات المكتب ونقطة التنسيق الرئيسية لإدارة ملفات التخليص ومراجعة المستندات وتقديم الاستشارات الجمركية المباشرة.",
-    capabilities: ["إدارة مركزية للملفات", "إشراف مخلص معتمد"],
-    coords: { x: 350, y: 165 },
-  },
-  {
-    id: "afar",
-    name: "جمارك عفار",
-    type: "مركز جمركي",
-    corridor: "البوابة الشرقية • محافظة البيضاء",
-    description:
-      "إنهاء معاملات التخليص والبيانات الجمركية للشحنات التجارية العابرة عبر مركز عفار مع متابعة ميدانية دقيقة.",
-    capabilities: ["تخليص الشاحنات التجارية", "تجهيز البيان والترسيم"],
-    coords: { x: 465, y: 195 },
-  },
-  {
-    id: "damt",
-    name: "جمارك دمت",
-    type: "مركز جمركي",
-    corridor: "المحور الجنوبي الأوسط",
-    description:
-      "متابعة مستندات ومعاملات البضائع الواردة عبر مركز جمارك دمت وتنسيق إجراءات الفحص والفسح الجمركي بسلاسة.",
-    capabilities: ["تدقيق استباقي للأوراق", "متابعة فورية للترسيم"],
-    coords: { x: 385, y: 242 },
-  },
-  {
-    id: "raheda",
-    name: "جمارك الراهدة",
-    type: "مركز جمركي",
-    corridor: "المحور الجنوبي • تعز",
-    description:
-      "تمثيل المستوردين وإنجاز الإجراءات الجمركية للشحنات التجارية عبر مركز جمارك الراهدة مع تقارير متابعة مستمرة.",
-    capabilities: ["تنسيق عبور الشحنات", "تقارير واتساب مرحلية"],
-    coords: { x: 295, y: 278 },
-  },
-  {
-    id: "hazm",
-    name: "جمارك الحزم",
-    type: "مركز جمركي",
-    corridor: "المحور الشمالي الشرقي • الجوف",
-    description:
-      "دعم التجار في استيفاء الأوراق وتخليص البضائع الواردة عبر مركز جمارك الحزم وفق الأنظمة والإجراءات المعتمدة.",
-    capabilities: ["وساطة الشحن البري", "إرشاد المتطلبات والرسوم"],
-    coords: { x: 455, y: 82 },
-  },
-];
-
-export function PortsNetworkShowcase() {
-  const [filter, setFilter] = useState<"all" | "sea" | "land">("all");
-  const [activeLocId, setActiveLocId] = useState<string>("hodeidah");
-
-  const filteredLocations = LOCATIONS.filter((loc) => {
-    if (filter === "sea") return loc.type === "ميناء بحري";
-    if (filter === "land") return loc.type === "مركز جمركي";
-    return true;
-  });
-
-  const activeLoc = LOCATIONS.find((l) => l.id === activeLocId) ?? LOCATIONS[0];
-  const dhamarHub = LOCATIONS.find((l) => l.id === "dhamar")!;
-
-  return (
-    <div className="locations-interactive">
-      {/* Interactive Filter & Corridor Map Panel */}
-      <div className="network-command-bar">
-        <div className="network-map-panel">
-          <div className="network-map-header">
-            <div className="network-map-title">
-              <span className="pulse-dot is-gold" />
-              <span>خريطة نطاق التغطية والممرات الجمركية</span>
-            </div>
-            <span className="network-map-hint">اختر أي نقطة لعرض تفاصيل الخدمة</span>
-          </div>
-
-          <div className="corridor-map-wrap">
-            <svg
-              viewBox="0 0 600 330"
-              className="corridor-map-svg"
-              role="img"
-              aria-label="خريطة تفاعلية لموانئ ومراكز عمل مكتب Yemen Customs Broker في اليمن"
-            >
-              <defs>
-                <radialGradient id="seaGlow" cx="25%" cy="50%" r="55%">
-                  <stop offset="0%" stopColor="#0ea5e9" stopOpacity="0.24" />
-                  <stop offset="100%" stopColor="#0b1b3a" stopOpacity="0" />
-                </radialGradient>
-                <linearGradient id="brokerRoute" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="#38bdf8" />
-                  <stop offset="50%" stopColor="#e86b1a" />
-                  <stop offset="100%" stopColor="#ff9c54" />
-                </linearGradient>
-              </defs>
-
-              {/* Subtle Radar & Grid Background */}
-              <rect width="600" height="330" fill="url(#seaGlow)" />
-              <g stroke="rgba(148,184,235,0.11)" strokeWidth="1">
-                <line x1="0" y1="82" x2="600" y2="82" />
-                <line x1="0" y1="165" x2="600" y2="165" />
-                <line x1="0" y1="248" x2="600" y2="248" />
-                <line x1="150" y1="0" x2="150" y2="330" />
-                <line x1="300" y1="0" x2="300" y2="330" />
-                <line x1="450" y1="0" x2="450" y2="330" />
-              </g>
-
-              {/* Stylized Red Sea Coastline Curve */}
-              <path
-                d="M 135 15 C 148 75, 165 125, 175 185 C 185 245, 215 288, 255 322 L 0 322 L 0 15 Z"
-                fill="rgba(14, 165, 233, 0.1)"
-                stroke="rgba(56, 189, 248, 0.38)"
-                strokeWidth="1.5"
-                strokeDasharray="5 5"
-              />
-              <text x="64" y="160" fill="rgba(125, 211, 252, 0.72)" fontSize="13" fontWeight="700">
-                البحر الأحمر
-              </text>
-
-              {/* Radar Rings around Dhamar HQ */}
-              <circle
-                cx={dhamarHub.coords.x}
-                cy={dhamarHub.coords.y}
-                r="48"
-                fill="none"
-                stroke="rgba(232,107,26,0.22)"
-                strokeDasharray="3 5"
-              />
-              <circle
-                cx={dhamarHub.coords.x}
-                cy={dhamarHub.coords.y}
-                r="92"
-                fill="none"
-                stroke="rgba(232,107,26,0.12)"
-              />
-
-              {/* Corridor Connections from Dhamar Hub */}
-              {LOCATIONS.filter((l) => l.id !== "dhamar").map((loc) => {
-                const isSelected = activeLocId === loc.id || activeLocId === "dhamar";
-                const midX = (dhamarHub.coords.x + loc.coords.x) / 2;
-                const midY = (dhamarHub.coords.y + loc.coords.y) / 2 - 18;
-                return (
-                  <path
-                    key={`route-${loc.id}`}
-                    d={`M ${dhamarHub.coords.x} ${dhamarHub.coords.y} Q ${midX} ${midY} ${loc.coords.x} ${loc.coords.y}`}
-                    fill="none"
-                    stroke={isSelected ? "url(#brokerRoute)" : "rgba(255,156,84,0.28)"}
-                    strokeWidth={isSelected ? "2.6" : "1.5"}
-                    strokeDasharray={isSelected ? "6 4" : "3 5"}
-                    className={isSelected ? "corridor-line-animated" : ""}
-                  />
-                );
-              })}
-
-              {/* Interactive Location Nodes */}
-              {LOCATIONS.map((loc) => {
-                const isSelected = activeLocId === loc.id;
-                const isSea = loc.type === "ميناء بحري";
-                const isHQ = loc.id === "dhamar";
-                return (
-                  <g
-                    key={loc.id}
-                    className="map-node"
-                    onClick={() => setActiveLocId(loc.id)}
-                    onMouseEnter={() => setActiveLocId(loc.id)}
-                    role="button"
-                    tabIndex={0}
-                    aria-label={loc.name}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        setActiveLocId(loc.id);
-                      }
-                    }}
-                  >
-                    {isSelected && (
-                      <circle
-                        cx={loc.coords.x}
-                        cy={loc.coords.y}
-                        r="20"
-                        fill={isSea ? "rgba(14,165,233,0.26)" : "rgba(232,107,26,0.28)"}
-                      />
-                    )}
-                    <circle
-                      cx={loc.coords.x}
-                      cy={loc.coords.y}
-                      r={isSelected ? 9 : isHQ ? 8 : 6.5}
-                      fill={isSea ? "#38bdf8" : isHQ ? "#ff9c54" : "#e86b1a"}
-                      stroke="#07132c"
-                      strokeWidth="2.5"
-                    />
-                    <rect
-                      x={loc.coords.x - 48}
-                      y={loc.coords.y + 13}
-                      width="96"
-                      height="24"
-                      rx="6"
-                      fill={isSelected ? "rgba(232,107,26,0.96)" : "rgba(11, 27, 58, 0.9)"}
-                      stroke={isSelected ? "#ff9c54" : "rgba(255,255,255,0.18)"}
-                      strokeWidth="1"
-                    />
-                    <text
-                      x={loc.coords.x}
-                      y={loc.coords.y + 29}
-                      textAnchor="middle"
-                      fill={isSelected ? "#ffffff" : "#e6eefb"}
-                      fontSize="11.5"
-                      fontWeight="800"
-                    >
-                      {loc.name}
-                    </text>
-                  </g>
-                );
-              })}
-            </svg>
-          </div>
-        </div>
-
-        {/* Selected Node Live Summary Card */}
-        <div className="network-spotlight-card">
-          <div className="spotlight-badge-row">
-            <span className={`spotlight-type ${activeLoc.type === "ميناء بحري" ? "is-sea" : ""}`}>
-              {activeLoc.type === "ميناء بحري" ? <ShipIcon /> : <PinIcon />}
-              {activeLoc.type}
-            </span>
-            <span className="spotlight-corridor">{activeLoc.corridor}</span>
-          </div>
-
-          <h3>{activeLoc.name}</h3>
-          <p>{activeLoc.description}</p>
-
-          <div className="spotlight-tags">
-            {activeLoc.capabilities.map((cap) => (
-              <span key={cap} className="spotlight-tag">
-                {cap}
+      <div className="aj-bento-grid">
+        {visibleServices.map((service) => (
+          <article
+            key={service.id}
+            className={`aj-service-card ${
+              service.featured && tab === "all" ? "is-featured" : ""
+            }`}
+          >
+            <div className="aj-service-top">
+              <span className="aj-service-icon">{serviceIcon(service.category)}</span>
+              <span className="aj-service-badge">{service.badge}</span>
+              <span className="aj-service-num" dir="ltr">
+                {service.code}
               </span>
-            ))}
-          </div>
+            </div>
 
-          <div className="spotlight-actions">
+            <h3>{service.title}</h3>
+            <p>{service.summary}</p>
+
+            <ul className="aj-service-bullets">
+              {service.bullets.map((b) => (
+                <li key={b}>
+                  <CheckIcon />
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+
             <a
-              className="btn btn-gold"
               href={buildWhatsAppUrl(
-                `السلام عليكم مكتب Yemen Customs Broker، أود الاستفسار عن متطلبات التخليص الجمركي في ${activeLoc.name}.`
+                `السلام عليكم مكتب الجميلي، أرغب في الاستفسار عن خدمة: ${service.title}.`
               )}
               target="_blank"
               rel="noreferrer"
+              className="aj-card-link"
             >
-              <WhatsAppIcon />
-              اطلب مخلصاً في {activeLoc.name}
+              <span>اطلب هذه الخدمة عبر واتساب</span>
+              <ArrowLeftIcon />
             </a>
+          </article>
+        ))}
+      </div>
+
+      {/* Cargo Specialties Strip */}
+      <div className="aj-cargo-strip">
+        <div className="aj-cargo-head">
+          <div>
+            <span className="aj-eyebrow-sm">تغطية شاملة لكافة القطاعات</span>
+            <h3>أنواع البضائع والشحنات التي يخلّصها مكتب الجميلي</h3>
           </div>
+          <a href="#contact" className="aj-inline-anchor">
+            <span>جهّز طلب شحنتك الآن</span>
+            <ArrowLeftIcon />
+          </a>
         </div>
-      </div>
 
-      {/* Filter Bar */}
-      <div className="locations-filter-bar" role="tablist" aria-label="تصفية نقاط التخليص">
-        <button
-          type="button"
-          role="tab"
-          aria-selected={filter === "all"}
-          className={`filter-pill ${filter === "all" ? "is-active" : ""}`}
-          onClick={() => setFilter("all")}
-        >
-          كافة النقاط <span>6</span>
-        </button>
-        <button
-          type="button"
-          role="tab"
-          aria-selected={filter === "sea"}
-          className={`filter-pill ${filter === "sea" ? "is-active" : ""}`}
-          onClick={() => setFilter("sea")}
-        >
-          الميناء البحري <span>1</span>
-        </button>
-        <button
-          type="button"
-          role="tab"
-          aria-selected={filter === "land"}
-          className={`filter-pill ${filter === "land" ? "is-active" : ""}`}
-          onClick={() => setFilter("land")}
-        >
-          المراكز الجمركية <span>5</span>
-        </button>
-      </div>
-
-      {/* Location Cards Grid */}
-      <div className="locations-grid">
-        {filteredLocations.map((location, index) => {
-          const isFeaturedSea = location.featured;
-          const isActive = activeLocId === location.id;
-          return (
-            <article
-              key={location.id}
-              className={`location-card ${isFeaturedSea ? "location-port" : ""} ${
-                isActive ? "is-selected" : ""
-              }`}
-              onMouseEnter={() => setActiveLocId(location.id)}
-              onClick={() => setActiveLocId(location.id)}
-            >
-              {isFeaturedSea && (
-                <div className="location-port-media" aria-hidden="true">
-                  <Image
-                    src="/images/hodeidah-seaport.jpg"
-                    alt="ميناء الحديدة البحري"
-                    fill
-                    sizes="(max-width: 900px) 100vw, 50vw"
-                    className="location-port-img"
-                  />
-                  <div className="location-port-scrim" />
-                </div>
+        <div className="aj-cargo-grid">
+          {CARGO_SPECIALTIES.map((cargo) => (
+            <a
+              key={cargo.title}
+              href={buildWhatsAppUrl(
+                `السلام عليكم مكتب الجميلي للتخليص الجمركي، لدي استفسار بخصوص (${cargo.title}).`
               )}
-
-              <div className="location-card-top">
-                <div className="location-symbol">
-                  {location.type === "ميناء بحري" ? <ShipIcon /> : <PinIcon />}
-                </div>
-                <div className="location-number" dir="ltr">
-                  {String(index + 1).padStart(2, "0")}
-                </div>
-              </div>
-
-              <div className="location-copy">
-                <div className="location-meta-badges">
-                  <span className="location-type">{location.type}</span>
-                  <span className="location-corridor">{location.corridor}</span>
-                </div>
-                <h3>{location.name}</h3>
-                <p>{location.description}</p>
-              </div>
-
-              <div className="location-card-footer">
-                <div className="location-mini-pills">
-                  {location.capabilities.slice(0, 2).map((cap) => (
-                    <span key={cap}>{cap}</span>
-                  ))}
-                </div>
-                <a
-                  href={buildWhatsAppUrl(
-                    `السلام عليكم مكتب Yemen Customs Broker، أرغب في معرفة إجراءات التخليص عبر ${location.name}.`
-                  )}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="location-ask-link"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  <span>استفسر</span>
-                  <ArrowLeftIcon />
-                </a>
-              </div>
-            </article>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
-
-/* ===========================
-   4. Interactive Clearance Process
-=========================== */
-
-type ClearanceStep = {
-  number: string;
-  title: string;
-  description: string;
-  icon: "doc" | "shield" | "ship" | "pin";
-  deliverables: string[];
-  note: string;
-};
-
-const PROCESS_STEPS: ClearanceStep[] = [
-  {
-    number: "01",
-    title: "استلام بيانات ومستندات الشحنة",
-    description:
-      "شاركنا تفاصيل البضاعة والمنفذ المستهدف عبر واتساب أو الاتصال لنفتح ملف الوساطة الجمركية فوراً.",
-    icon: "doc",
-    deliverables: [
-      "تفاصيل الأصناف والكميات",
-      "تحديد الميناء أو المركز الجمركي",
-      "نسخة بوليصة الشحن والفاتورة الأولية",
-    ],
-    note: "رد سريع من المخلص المسؤول في مكتب ذمار لتوجيهك منذ الخطوة الأولى.",
-  },
-  {
-    number: "02",
-    title: "الفحص المسبق وتدقيق الأوراق",
-    description:
-      "ندقق الفاتورة التجارية وقائمة التعبئة وشهادة المنشأ للتحقق من مطابقتها للوائح وتفادي أي ملاحظات جمركية.",
-    icon: "shield",
-    deliverables: [
-      "مطابقة الأوزان والبنود والأوصاف",
-      "التحقق من التصاريح والموافقات اللازمة",
-      "تنبيهك لأي نواقص قبل وصول الشحنة",
-    ],
-    note: "المراجعة المبكرة للوثائق تحميك من التأخير وغرامات التخزين.",
-  },
-  {
-    number: "03",
-    title: "اعتماد الخطة والتكاليف بوضوح",
-    description:
-      "نوضح لك نطاق الوساطة والخطوات الإجرائية والرسوم التقديرية بشفافية كاملة قبل المباشرة في الترسيم.",
-    icon: "ship",
-    deliverables: [
-      "خارطة تنفيذ مخصصة للمنفذ",
-      "وضوح تام في الأتعاب والمتطلبات",
-      "موافقة رسمية لبدء الإجراءات",
-    ],
-    note: "التزام كامل بالشفافية المالية والإجرائية دون أي مفاجآت.",
-  },
-  {
-    number: "04",
-    title: "المتابعة الميدانية حتى الفسح",
-    description:
-      "يباشر فريقنا إجراءات البيان والمعاينة والترسيم ميدانياً مع تزويدك بتحديثات متتابعة حتى خروج الشحنة.",
-    icon: "pin",
-    deliverables: [
-      "تحديثات فورية عبر واتساب",
-      "متابعة المعاينة واستكمال الترسيم",
-      "استلام إذن الفسح وتنسيق التسليم",
-    ],
-    note: "مرافقة مهنية لملفك الجمركي حتى تصل بضاعتك بسلام.",
-  },
-];
-
-function renderStepIcon(icon: ClearanceStep["icon"]) {
-  switch (icon) {
-    case "doc":
-      return <DocumentIcon />;
-    case "shield":
-      return <ShieldIcon />;
-    case "ship":
-      return <ShipIcon />;
-    case "pin":
-      return <PinIcon />;
-  }
-}
-
-export function InteractiveClearanceProcess() {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const current = PROCESS_STEPS[activeIndex];
-  const progressPercent = ((activeIndex + 1) / PROCESS_STEPS.length) * 100;
-
-  return (
-    <div className="process-interactive-wrapper">
-      {/* Connected Progress Track */}
-      <div className="process-track-bar" aria-hidden="true">
-        <div
-          className="process-track-progress"
-          style={{ width: `${progressPercent}%` }}
-        />
-      </div>
-
-      <div className="process-grid">
-        {PROCESS_STEPS.map((step, index) => {
-          const isActive = index === activeIndex;
-          const isPassed = index < activeIndex;
-          return (
-            <button
-              key={step.number}
-              type="button"
-              className={`process-item ${isActive ? "is-active" : ""} ${
-                isPassed ? "is-passed" : ""
-              }`}
-              onClick={() => setActiveIndex(index)}
-              onMouseEnter={() => setActiveIndex(index)}
-              aria-pressed={isActive}
+              target="_blank"
+              rel="noreferrer"
+              className="aj-cargo-tile"
             >
-              <div className="process-item-top">
-                <div className="process-icon">{renderStepIcon(step.icon)}</div>
-                <span className="process-number" dir="ltr">
-                  {step.number}
-                </span>
+              <div className="aj-cargo-tile-top">
+                <LayersIcon />
+                <strong>{cargo.title}</strong>
               </div>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
-              <div className="process-step-cue">
-                <span>{isActive ? "الخطوة المحددة" : "عرض المخرجات"}</span>
-                <ArrowLeftIcon />
-              </div>
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Live Step Details Panel */}
-      <div className="process-detail-panel" aria-live="polite">
-        <div className="process-detail-head">
-          <div className="process-detail-badge">
-            <span dir="ltr">{current.number}</span>
-            <strong>{current.title}</strong>
-          </div>
-          <p className="process-detail-note">{current.note}</p>
-        </div>
-
-        <div className="process-deliverables">
-          {current.deliverables.map((item) => (
-            <div key={item} className="deliverable-chip">
-              <CheckCircleIcon />
-              <span>{item}</span>
-            </div>
+              <span>{cargo.detail}</span>
+            </a>
           ))}
         </div>
       </div>
@@ -1032,86 +527,612 @@ export function InteractiveClearanceProcess() {
 }
 
 /* ===========================
-   5. Quick Clearance WhatsApp Builder
+   3. Master-Detail Ports & Customs Hubs Directory
 =========================== */
 
-const PORT_OPTIONS = [
+type HubItem = {
+  id: string;
+  code: string;
+  name: string;
+  shortName: string;
+  kind: "ميناء بحري" | "منفذ ومركز جمركي";
+  region: string;
+  headline: string;
+  description: string;
+  cargoTypes: string[];
+  keySteps: string[];
+  image?: string;
+};
+
+const CUSTOMS_HUBS: HubItem[] = [
+  {
+    id: "hodeidah",
+    code: "HDH",
+    name: "ميناء الحديدة البحري",
+    shortName: "ميناء الحديدة",
+    kind: "ميناء بحري",
+    region: "ساحل البحر الأحمر • البوابة البحرية الرئيسية",
+    headline: "تخليص جمركي ميناء الحديدة للحاويات والشحنات البحرية",
+    description:
+      "يمثّل مكتب الجميلي المستوردين في ميناء الحديدة لإنجاز كافة إجراءات تخليص الحاويات والبضائع البحرية، بدايةً من مراجعة بوليصة الشحن والتنسيق مع الوكيل الملاحي حتى الترسيم والفسح وخروج الحاويات دون تأخير.",
+    cargoTypes: ["حاويات 20 و40 قدم", "تخليص مواد غذائية", "تخليص مواد بناء ومعدات", "بضائع استيراد عامة"],
+    keySteps: [
+      "استلام البوليصة والفاتورة قبل وصول الباخرة",
+      "مراجعة الوكيل الملاحي واستخراج إذن التسليم",
+      "تقديم البيان الجمركي وإنهاء المعاينة والرسوم",
+    ],
+    image: "/images/hodeidah-seaport.jpg",
+  },
+  {
+    id: "dhamar",
+    code: "DMR",
+    name: "جمارك ذمار (المقر الرئيسي)",
+    shortName: "جمارك ذمار",
+    kind: "منفذ ومركز جمركي",
+    region: "محافظة ذمار • المركز الإداري لمكتب الجميلي",
+    headline: "مكتب الجميلي المركزي لمتابعة معاملات جمارك ذمار",
+    description:
+      "يقع مقر مكتب الجميلي الرئيسي في محافظة ذمار، حيث نشرف مباشرةً على تدقيق المستندات وتصنيف البضائع وفق نظام HS Code ومتابعة معاملات جمارك ذمار وتنسيق الربط بين الميناء والمراكز الجمركية.",
+    cargoTypes: ["بضائع تجارية عامة", "شاحنات نقل بري", "مواد غذائية واستهلاكية", "استشارات HS Code والرسوم"],
+    keySteps: [
+      "استقبال مباشر للعملاء وفحص أوراق الشحنة",
+      "إعداد البيان الجمركي ومطابقة شهادة المنشأ",
+      "متابعة ميدانية فورية حتى الفسح النهائي",
+    ],
+    image: "/images/customs-containers-hub.jpg",
+  },
+  {
+    id: "afar",
+    code: "AFR",
+    name: "منفذ وجمارك عفار",
+    shortName: "منفذ عفار",
+    kind: "منفذ ومركز جمركي",
+    region: "محافظة البيضاء • المحور الشرقي",
+    headline: "تخليص الشاحنات والبضائع عبر منفذ عفار الجمركي",
+    description:
+      "نقدّم خدمات التخليص الجمركي ومتابعة المعاملات للشحنات التجارية والشاحنات العابرة عبر منفذ عفار، مع تنظيم البيان الجمركي وتدقيق الفواتير مسبقاً لضمان انسيابية العبور.",
+    cargoTypes: ["تخليص شاحنات وبرادات", "تخليص مواد غذائية", "تخليص مواد بناء", "بضائع تجارية واستهلاكية"],
+    keySteps: [
+      "تجهيز ملف الشاحنة قبل وصولها إلى منفذ عفار",
+      "متابعة الترسيم والمعاينة الجمركية ميدانياً",
+      "إشعار التاجر فور صدور إذن الفسح والعبور",
+    ],
+  },
+  {
+    id: "damt",
+    code: "DMT",
+    name: "منفذ وجمارك دمت",
+    shortName: "منفذ دمت",
+    kind: "منفذ ومركز جمركي",
+    region: "المحور الجنوبي الأوسط",
+    headline: "إنجاز معاملات التخليص الجمركي في منفذ دمت",
+    description:
+      "يتابع فريق مكتب الجميلي إجراءات تخليص البضائع والواردات المارة عبر منفذ دمت، مع مراجعة استباقية للأوراق وتقدير المتطلبات لتقليل زمن بقاء الشاحنات في المركز الجمركي.",
+    cargoTypes: ["شحنات تجارية برية", "تخليص معدات وقطع غيار", "مواد بناء ومستلزمات", "طرود وبضائع مجمّعة"],
+    keySteps: [
+      "فحص الفاتورة التجارية وبيان العبوة مسبقاً",
+      "تقديم البيان الجمركي ومتابعة التقييم والرسوم",
+      "استكمال إجراءات الفسح وتسليم الأوراق",
+    ],
+  },
+  {
+    id: "raheda",
+    code: "RHD",
+    name: "منفذ وجمارك الراهدة",
+    shortName: "منفذ الراهدة",
+    kind: "منفذ ومركز جمركي",
+    region: "محافظة تعز • المحور الجنوبي",
+    headline: "متابعة وتخليص الشحنات عبر منفذ الراهدة",
+    description:
+      "خدمات وساطة وتخليص جمركي متكاملة في منفذ الراهدة للشحنات التجارية والمركبات والمعدات، بإشراف مخلصين ذوي خبرة عملية بإجراءات المركز ومتطلباته النظامية.",
+    cargoTypes: ["تخليص شاحنات ومركبات", "مواد غذائية وتجارية", "معدات وآلات", "بضائع استيراد عامة"],
+    keySteps: [
+      "التحقق من اكتمال التصاريح والمستندات قبل الوصول",
+      "متابعة المعاينة وتثبيت البند الجمركي HS Code",
+      "تزويد العميل بتقارير مرحلية حتى خروج الشحنة",
+    ],
+  },
+  {
+    id: "hazm",
+    code: "HZM",
+    name: "جمارك ومنفذ الحزم",
+    shortName: "جمارك الحزم",
+    kind: "منفذ ومركز جمركي",
+    region: "محافظة الجوف • المحور الشمالي الشرقي",
+    headline: "تخليص جمركي ومراجعة وثائق في جمارك الحزم",
+    description:
+      "نساند المستوردين والتجار في إنهاء معاملات الشحن البري والتخليص الجمركي عبر جمارك الحزم، مع توضيح الرسوم والمتطلبات مسبقاً ومتابعة ملف الشحنة حتى الفسح.",
+    cargoTypes: ["شحنات برية وشاحنات", "تخليص مواد بناء", "معدات ثقيلة وقطع غيار", "سلع تجارية متنوعة"],
+    keySteps: [
+      "مراجعة مستندات الشحن وتحديد المتطلبات",
+      "تنظيم البيان الجمركي ومتابعة المعاملة بالموقع",
+      "إصدار الفسح وتنسيق مواصلة خط السير",
+    ],
+  },
+];
+
+export function PortsDirectoryShowcase() {
+  const [selectedId, setSelectedId] = useState<string>(CUSTOMS_HUBS[0].id);
+  const current = CUSTOMS_HUBS.find((h) => h.id === selectedId) ?? CUSTOMS_HUBS[0];
+
+  return (
+    <div className="aj-ports-directory">
+      <div className="aj-ports-master-detail">
+        {/* Right Rail: Vertical Selector */}
+        <div className="aj-ports-rail" role="tablist" aria-label="اختر الميناء أو المنفذ الجمركي">
+          {CUSTOMS_HUBS.map((hub) => {
+            const isActive = hub.id === current.id;
+            return (
+              <button
+                key={hub.id}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                className={`aj-port-tab ${isActive ? "is-active" : ""}`}
+                onClick={() => setSelectedId(hub.id)}
+              >
+                <div className="aj-port-tab-meta">
+                  <span className="aj-port-code" dir="ltr">
+                    {hub.code}
+                  </span>
+                  <span className={`aj-port-kind ${hub.kind === "ميناء بحري" ? "is-sea" : ""}`}>
+                    {hub.kind}
+                  </span>
+                </div>
+                <strong className="aj-port-tab-name">{hub.name}</strong>
+                <span className="aj-port-tab-region">{hub.region}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Left Stage: Detailed Hub Dossier */}
+        <div className="aj-port-dossier" role="tabpanel">
+          {current.image ? (
+            <div className="aj-dossier-media">
+              <Image
+                src={current.image}
+                alt={current.name}
+                fill
+                sizes="(max-width: 960px) 100vw, 60vw"
+                className="aj-dossier-img"
+              />
+              <div className="aj-dossier-scrim" />
+              <div className="aj-dossier-media-badge">
+                <span className="aj-live-dot" />
+                <span>تغطية فعالة • {current.name}</span>
+              </div>
+            </div>
+          ) : (
+            <div className="aj-dossier-banner">
+              <div className="aj-dossier-banner-icon">
+                <TruckIcon />
+              </div>
+              <div>
+                <span className="aj-dossier-banner-code" dir="ltr">
+                  HUB // {current.code}
+                </span>
+                <strong>{current.region}</strong>
+              </div>
+            </div>
+          )}
+
+          <div className="aj-dossier-body">
+            <div className="aj-dossier-head">
+              <span className="aj-dossier-pill">{current.kind}</span>
+              <h3>{current.headline}</h3>
+              <p>{current.description}</p>
+            </div>
+
+            <div className="aj-dossier-cols">
+              <div className="aj-dossier-box">
+                <h4>أبرز الشحنات المغطاة</h4>
+                <div className="aj-dossier-chips">
+                  {current.cargoTypes.map((c) => (
+                    <span key={c}>{c}</span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="aj-dossier-box">
+                <h4>آلية التنفيذ في {current.shortName}</h4>
+                <ul className="aj-dossier-steps">
+                  {current.keySteps.map((step) => (
+                    <li key={step}>
+                      <CheckIcon />
+                      <span>{step}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="aj-dossier-actions">
+              <a
+                href={buildWhatsAppUrl(
+                  `السلام عليكم مكتب الجميلي للتخليص الجمركي، أرغب في الاستفسار عن التخليص في ${current.name}.`
+                )}
+                target="_blank"
+                rel="noreferrer"
+                className="aj-btn aj-btn-gold"
+              >
+                <WhatsAppIcon />
+                <span>تواصل للتخليص عبر {current.shortName}</span>
+              </a>
+              <a href={TELEPHONE} className="aj-btn aj-btn-dark-outline" dir="ltr">
+                <PhoneIcon />
+                <span>{PHONE_DISPLAY}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Compact All-Hubs Index Row for Instant Scannability & SEO */}
+      <div className="aj-ports-index-strip">
+        {CUSTOMS_HUBS.map((hub) => (
+          <button
+            key={`idx-${hub.id}`}
+            type="button"
+            className={`aj-port-mini ${hub.id === current.id ? "is-active" : ""}`}
+            onClick={() => setSelectedId(hub.id)}
+          >
+            <PinIcon />
+            <span>{hub.shortName}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/* ===========================
+   4. Workflow Timeline + Interactive Document Readiness Checker
+=========================== */
+
+const WORKFLOW_STAGES = [
+  {
+    num: "01",
+    title: "استلام بيانات الشحنة ومراجعة الأوراق الأولية",
+    desc: "تُرسل لنا نسخة بوليصة الشحن والفاتورة التجارية وتفاصيل البضاعة عبر واتساب مكتب الجميلي لفتح ملف تخليص فوري.",
+  },
+  {
+    num: "02",
+    title: "تصنيف البضاعة (HS Code) وتقدير الرسوم الجمركية",
+    desc: "نحدد رمز الترميز المنسق HS Code المناسب لكل صنف ونوضح لك الرسوم الجمركية والتصاريح المطلوبة بشفافية كاملة قبل التنفيذ.",
+  },
+  {
+    num: "03",
+    title: "تنظيم البيان الجمركي وتنسيق الوكيل الملاحي",
+    desc: "نعدّ البيان الجمركي بدقة عالية ونتواصل مع الوكيل الملاحي في ميناء الحديدة أو إدارة المركز الجمركي لاستكمال الأذونات.",
+  },
+  {
+    num: "04",
+    title: "المعاينة الميدانية والترسيم ومتابعة المعاملة",
+    desc: "يباشر فريقنا الميداني حضور المعاينة الجمركية وإنهاء إجراءات الترسيم وسداد الرسوم الرسمية مع إرسال تحديثات فورية لك.",
+  },
+  {
+    num: "05",
+    title: "إصدار إذن الفسح الجمركي وتنسيق الاستلام",
+    desc: "استلام إذن الفسح الجمركي الرسمي وإخراج الحاوية أو الشاحنة وتنسيق وصولها إلى مستودعك بسلام وأمان.",
+  },
+];
+
+const DOC_CHECKLIST = [
+  { id: "bl", label: "بوليصة الشحن (B/L) أو بيان الشاحنة البري", required: true },
+  { id: "invoice", label: "الفاتورة التجارية (Commercial Invoice)", required: true },
+  { id: "packing", label: "قائمة التعبئة والأوزان (Packing List)", required: true },
+  { id: "origin", label: "شهادة المنشأ المصدّقة (Certificate of Origin)", required: true },
+  { id: "hscode", label: "وصف الأصناف أو رموز HS Code الأولية", required: false },
+  { id: "permits", label: "شهادات المواصفات / تصاريح المواد الغذائية أو المعدات", required: false },
+];
+
+export function WorkflowAndDocsStudio() {
+  const [checkedDocs, setCheckedDocs] = useState<string[]>(["bl", "invoice"]);
+
+  const toggleDoc = (id: string) => {
+    setCheckedDocs((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+  };
+
+  const readiness = Math.round((checkedDocs.length / DOC_CHECKLIST.length) * 100);
+  const readyLabels = DOC_CHECKLIST.filter((d) => checkedDocs.includes(d.id)).map((d) => d.label);
+  const missingLabels = DOC_CHECKLIST.filter((d) => !checkedDocs.includes(d.id)).map(
+    (d) => d.label
+  );
+
+  const checklistMessage = [
+    "السلام عليكم مكتب الجميلي للتخليص الجمركي، قمت بفحص جاهزية مستندات شحنتي:",
+    `- نسبة الجاهزية: ${readiness}%`,
+    readyLabels.length ? `- المستندات الجاهزة: ${readyLabels.join("، ")}` : "- لا توجد مستندات جاهزة حالياً",
+    missingLabels.length
+      ? `- أحتاج مساعدة في: ${missingLabels.join("، ")}`
+      : "- كافة المستندات جاهزة للتخليص.",
+  ].join("\n");
+
+  return (
+    <div className="aj-workflow-grid">
+      {/* Right Column: Vertical 5-Step Timeline */}
+      <div className="aj-timeline">
+        {WORKFLOW_STAGES.map((stage) => (
+          <div key={stage.num} className="aj-timeline-step">
+            <div className="aj-timeline-marker" dir="ltr">
+              {stage.num}
+            </div>
+            <div className="aj-timeline-card">
+              <h3>{stage.title}</h3>
+              <p>{stage.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Left Column: Interactive Document Readiness Checker */}
+      <aside className="aj-doc-checker" aria-label="فاحص جاهزية مستندات التخليص الجمركي">
+        <div className="aj-doc-checker-head">
+          <div className="aj-doc-icon">
+            <ShieldIcon />
+          </div>
+          <div>
+            <span className="aj-doc-kicker">أداة مجانية من مكتب الجميلي</span>
+            <h3>فاحص جاهزية مستندات شحنتك</h3>
+          </div>
+        </div>
+
+        <p className="aj-doc-intro">
+          حدّد الأوراق المتوفرة لديك حالياً لمعرفة جاهزية ملفك الجمركي، ثم أرسل
+          الحالة مباشرة إلى المخلص الجمركي لمراجعتها واستكمال النواقص.
+        </p>
+
+        <div className="aj-readiness-bar-wrap">
+          <div className="aj-readiness-meta">
+            <span>مؤشر جاهزية الملف الجمركي</span>
+            <strong dir="ltr">{readiness}%</strong>
+          </div>
+          <div className="aj-readiness-track" aria-hidden="true">
+            <div className="aj-readiness-fill" style={{ width: `${readiness}%` }} />
+          </div>
+        </div>
+
+        <div className="aj-checklist">
+          {DOC_CHECKLIST.map((doc) => {
+            const checked = checkedDocs.includes(doc.id);
+            return (
+              <button
+                key={doc.id}
+                type="button"
+                className={`aj-check-row ${checked ? "is-checked" : ""}`}
+                onClick={() => toggleDoc(doc.id)}
+                aria-pressed={checked}
+              >
+                <span className="aj-checkbox">{checked && <CheckIcon />}</span>
+                <span className="aj-check-label">{doc.label}</span>
+                <span className="aj-check-tag">
+                  {doc.required ? "أساسي" : "حسب الصنف"}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <a
+          href={buildWhatsAppUrl(checklistMessage)}
+          target="_blank"
+          rel="noreferrer"
+          className="aj-btn aj-btn-emerald aj-doc-cta"
+        >
+          <WhatsAppIcon />
+          <span>أرسل حالة مستنداتك لمكتب الجميلي</span>
+        </a>
+      </aside>
+    </div>
+  );
+}
+
+/* ===========================
+   5. SEO-Rich FAQ Accordion
+=========================== */
+
+const FAQ_ITEMS = [
+  {
+    q: "ما هي المستندات المطلوبة لبدء التخليص الجمركي في ميناء الحديدة ومنافذ اليمن؟",
+    a: "لإتمام تخليص البضائع والحاويات دون تأخير نحتاج عادةً إلى الفاتورة التجارية الأصلية، بوليصة الشحن (B/L) أو بيان الشاحنة، قائمة التعبئة (Packing List)، وشهادة المنشأ، إضافةً إلى تصاريح المواصفات أو الصحة إذا كانت الشحنة مواد غذائية أو معدات خاصة. يقوم مكتب الجميلي بمراجعة كافة الأوراق مسبقاً للتأكد من مطابقتها.",
+  },
+  {
+    q: "ما هي المنافذ والمراكز الجمركية التي يغطيها مكتب الجميلي للتخليص الجمركي؟",
+    a: "نعمل من مقرنا الرئيسي في محافظة ذمار ونغطي عمليات التخليص الجمركي في ميناء الحديدة البحري، وجمارك ذمار، ومنفذ عفار، ومنفذ دمت، ومنفذ الراهدة، وجمارك الحزم، مع متابعة ميدانية متواصلة للمعاملات في كل منفذ.",
+  },
+  {
+    q: "كيف يتم تصنيف البضائع وفق نظام ترميز HS Code وتقدير الرسوم الجمركية؟",
+    a: "يعتمد تحديد الرسوم الجمركية في اليمن على التصنيف الصحيح للسلعة ضمن نظام الترميز المنسق (HS Code). يساعدك فريق مكتب الجميلي قبل الشحن على تحديد البند الجمركي الدقيق، وتوضيح الرسوم الجمركية المتوقعة والاشتراطات الرقابية لتفادي أي فروقات أو تأخير عند الترسيم.",
+  },
+  {
+    q: "هل يتخصص مكتب الجميلي في تخليص المواد الغذائية ومواد البناء والمعدات والشاحنات؟",
+    a: "نعم، لدينا خبرة عملية واسعة في تخليص الحاويات (20 و40 قدم)، وتخليص الشاحنات البرية والمركبات، وتخليص المواد الغذائية والاستهلاكية، وتخليص مواد البناء كالحديد والأسمنت، وتخليص المعدات الثقيلة وقطع الغيار وكافة بضائع الاستيراد والتصدير في اليمن.",
+  },
+  {
+    q: "ما دور المخلص الجمركي في التنسيق مع الوكيل الملاحي وتقليل غرامات الأرضيات؟",
+    a: "يبدأ مكتب الجميلي بتدقيق المستندات وتجهيز ملف البيان الجمركي قبل رسو الباخرة في ميناء الحديدة، ثم ينسّق مباشرةً مع الوكيل الملاحي لاستصدار إذن التسليم وإنهاء المعاينة والترسيم بسرعة، مما يختصر أيام بقاء الحاوية ويحمي المستورد من غرامات الأرضيات والتأخير.",
+  },
+  {
+    q: "كيف يمكنني التواصل مع مكتب الجميلي لطلب خدمة شحن وتخليص أو متابعة معاملة جمركية؟",
+    a: "يمكنك التواصل معنا مباشرةً عبر الاتصال الهاتفي أو واتساب على الرقم +967 773 234 389، أو استخدام نموذج تجهيز الطلب في أسفل الصفحة لتحديد المنفذ ونوع البضاعة والحصول على استشارة فورية من المخلص المسؤول.",
+  },
+];
+
+export function CustomsFaqAccordion() {
+  const [openIndex, setOpenIndex] = useState<number>(0);
+
+  return (
+    <div className="aj-faq-list">
+      {FAQ_ITEMS.map((item, idx) => {
+        const isOpen = openIndex === idx;
+        return (
+          <div key={item.q} className={`aj-faq-item ${isOpen ? "is-open" : ""}`}>
+            <button
+              type="button"
+              className="aj-faq-trigger"
+              aria-expanded={isOpen}
+              onClick={() => setOpenIndex(isOpen ? -1 : idx)}
+            >
+              <span className="aj-faq-num" dir="ltr">
+                {String(idx + 1).padStart(2, "0")}
+              </span>
+              <span className="aj-faq-question">{item.q}</span>
+              <span className="aj-faq-chevron">
+                <ChevronDownIcon />
+              </span>
+            </button>
+            <div className="aj-faq-panel" aria-hidden={!isOpen}>
+              <div className="aj-faq-answer">
+                <p>{item.a}</p>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/* ===========================
+   6. Smart Al-Jumaili Inquiry Desk
+=========================== */
+
+const HUB_OPTIONS = [
   "ميناء الحديدة",
   "جمارك ذمار",
-  "جمارك عفار",
-  "جمارك دمت",
-  "جمارك الراهدة",
+  "منفذ عفار",
+  "منفذ دمت",
+  "منفذ الراهدة",
   "جمارك الحزم",
 ];
 
-const CARGO_OPTIONS = [
-  "حاوية بحرية (20 / 40 قدم)",
-  "شحنة برية / شاحنة بضائع",
-  "بضائع استيراد تجارية",
-  "تدقيق مستندات واستشارة جمركية",
+const CARGO_TYPES = [
+  "تخليص حاويات (20 / 40 قدم)",
+  "تخليص مواد غذائية",
+  "تخليص مواد بناء وحديد",
+  "تخليص معدات ثقيلة وآلات",
+  "تخليص شاحنات ومركبات",
+  "بضائع تجارية عامة",
 ];
 
-export function QuickClearanceBuilder() {
-  const [selectedPort, setSelectedPort] = useState(PORT_OPTIONS[0]);
-  const [selectedCargo, setSelectedCargo] = useState(CARGO_OPTIONS[0]);
+const SERVICE_TYPES = [
+  "تخليص جمركي كامل وبيان جمركي",
+  "تصنيف HS Code وتقدير الرسوم الجمركية",
+  "مراجعة مستندات قبل الشحن",
+  "تنسيق وكيل ملاحي ومتابعة معاملة",
+];
 
-  const message = `السلام عليكم مكتب المخلص الجمركي المعتمد (Yemen Customs Broker)، أرغب في طلب خدمة تخليص جمركي:\n- المنفذ أو المركز: ${selectedPort}\n- نوع الشحنة: ${selectedCargo}`;
+export function JumailiInquiryDesk() {
+  const [hub, setHub] = useState(HUB_OPTIONS[0]);
+  const [cargo, setCargo] = useState(CARGO_TYPES[0]);
+  const [service, setService] = useState(SERVICE_TYPES[0]);
+  const [note, setNote] = useState("");
+
+  const cleanNote = note.trim();
+  const fullMessage = [
+    "السلام عليكم مكتب الجميلي للتخليص الجمركي، أرغب في تقديم طلب خدمة:",
+    `- الميناء أو المنفذ: ${hub}`,
+    `- نوع الشحنة: ${cargo}`,
+    `- الخدمة المطلوبة: ${service}`,
+    cleanNote ? `- تفاصيل إضافية: ${cleanNote}` : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
 
   return (
-    <div className="quick-builder">
-      <div className="quick-builder-header">
-        <span className="pulse-dot is-gold" />
-        <strong>أرسل تفاصيل شحنتك للمخلص مباشرة</strong>
+    <div className="aj-inquiry-desk">
+      <div className="aj-inquiry-header">
+        <div>
+          <span className="aj-inquiry-kicker">مكتب الطلبات المباشرة</span>
+          <h3>جهّز طلب التخليص وأرسله إلى مكتب الجميلي</h3>
+        </div>
+        <span className="aj-inquiry-badge">
+          <span className="aj-live-dot" />
+          رد فوري عبر واتساب
+        </span>
       </div>
 
-      <div className="quick-builder-group">
-        <span className="quick-builder-label">1. حدّد الميناء أو المركز الجمركي:</span>
-        <div className="quick-chips">
-          {PORT_OPTIONS.map((port) => (
+      <div className="aj-inquiry-group">
+        <label className="aj-inquiry-label">1. اختر الميناء أو المركز الجمركي:</label>
+        <div className="aj-chip-group">
+          {HUB_OPTIONS.map((item) => (
             <button
-              key={port}
+              key={item}
               type="button"
-              className={`quick-chip ${selectedPort === port ? "is-selected" : ""}`}
-              onClick={() => setSelectedPort(port)}
+              className={`aj-chip ${hub === item ? "is-selected" : ""}`}
+              onClick={() => setHub(item)}
             >
-              {port}
+              {item}
             </button>
           ))}
         </div>
       </div>
 
-      <div className="quick-builder-group">
-        <span className="quick-builder-label">2. اختر طبيعة الشحنة أو الخدمة المطلوبة:</span>
-        <div className="quick-chips">
-          {CARGO_OPTIONS.map((cargo) => (
+      <div className="aj-inquiry-group">
+        <label className="aj-inquiry-label">2. اختر نوع البضاعة أو الشحنة:</label>
+        <div className="aj-chip-group">
+          {CARGO_TYPES.map((item) => (
             <button
-              key={cargo}
+              key={item}
               type="button"
-              className={`quick-chip ${selectedCargo === cargo ? "is-selected" : ""}`}
-              onClick={() => setSelectedCargo(cargo)}
+              className={`aj-chip ${cargo === item ? "is-selected" : ""}`}
+              onClick={() => setCargo(item)}
             >
-              {cargo}
+              {item}
             </button>
           ))}
         </div>
       </div>
 
-      <div className="quick-builder-summary">
-        <div className="quick-summary-text">
-          <span>ملخص الطلب المختار:</span>
+      <div className="aj-inquiry-group">
+        <label className="aj-inquiry-label">3. الخدمة المطلوبة:</label>
+        <div className="aj-chip-group">
+          {SERVICE_TYPES.map((item) => (
+            <button
+              key={item}
+              type="button"
+              className={`aj-chip ${service === item ? "is-selected" : ""}`}
+              onClick={() => setService(item)}
+            >
+              {item}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="aj-inquiry-group">
+        <label htmlFor="cargo-note" className="aj-inquiry-label">
+          4. ملاحظة سريعة حول الشحنة (اختياري):
+        </label>
+        <input
+          id="cargo-note"
+          type="text"
+          className="aj-inquiry-input"
+          placeholder="مثال: حاوية 40 قدم مواد غذائية قادمة إلى ميناء الحديدة..."
+          value={note}
+          onChange={(e) => setNote(e.target.value)}
+        />
+      </div>
+
+      <div className="aj-inquiry-footer">
+        <div className="aj-inquiry-preview">
+          <span>ملخص الطلب:</span>
           <strong>
-            {selectedPort} • {selectedCargo}
+            {hub} • {cargo}
           </strong>
         </div>
 
         <a
-          className="btn btn-gold quick-builder-cta"
-          href={buildWhatsAppUrl(message)}
+          href={buildWhatsAppUrl(fullMessage)}
           target="_blank"
           rel="noreferrer"
+          className="aj-btn aj-btn-gold aj-inquiry-submit"
         >
           <WhatsAppIcon />
-          تواصل عبر واتساب الآن
+          <span>إرسال الطلب عبر واتساب</span>
         </a>
       </div>
     </div>

@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#17346D"/>
-      <stop offset="100%" stop-color="#07132C"/>
+    <linearGradient id="emeraldBg" x1="8" y1="6" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#173830"/>
+      <stop offset="100%" stop-color="#091714"/>
     </linearGradient>
-    <linearGradient id="orangeGrad" x1="24" y1="22" x2="96" y2="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF9C54"/>
-      <stop offset="100%" stop-color="#E86B1A"/>
+    <linearGradient id="brassGold" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0CE86"/>
+      <stop offset="55%" stop-color="#C99A45"/>
+      <stop offset="100%" stop-color="#9A7024"/>
     </linearGradient>
   </defs>
-  <rect width="120" height="120" rx="26" fill="url(#bgGrad)"/>
-  <path d="M60 16L94 29V57C94 79 79.5 96.5 60 104C40.5 96.5 26 79 26 57V29L60 16Z" stroke="url(#orangeGrad)" stroke-width="4.5" fill="rgba(232,107,26,0.08)"/>
-  <path d="M36 67H84L77.5 81H42.5L36 67Z" fill="url(#orangeGrad)"/>
-  <rect x="44" y="45" width="32" height="17" rx="2.5" fill="#FF9C54"/>
-  <rect x="52" y="35" width="16" height="10" rx="2" fill="#FFFFFF"/>
-  <path d="M60 25V35" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M34 89C42 85 50 85 60 89C70 93 78 93 86 89" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <rect width="120" height="120" rx="22" fill="url(#emeraldBg)"/>
+  <rect x="7" y="7" width="106" height="106" rx="16" stroke="url(#brassGold)" stroke-width="1.5" stroke-opacity="0.45"/>
+  <!-- Architectural Octagonal Seal -->
+  <path d="M40 20H80L100 40V80L80 100H40L20 80V40L40 20Z" stroke="url(#brassGold)" stroke-width="3.5" fill="rgba(201,154,69,0.08)"/>
+  <!-- Stylized Geometric Al-Jumaili Emblem (J + Maritime Container Crest) -->
+  <path d="M42 42H78L72 52H54V66C54 71.5 58 75 64 75C69.5 75 74 71.5 75.5 66H85C83 77.5 74.5 84.5 63.5 84.5C51 84.5 42.5 76.5 42.5 64.5V42Z" fill="url(#brassGold)"/>
+  <circle cx="66" cy="61" r="4.5" fill="#F0CE86"/>
+  <path d="M35 92H85" stroke="#5EE0B2" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
 </svg>
