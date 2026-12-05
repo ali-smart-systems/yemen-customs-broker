@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const PHONE = "967773234398";
@@ -161,15 +162,23 @@ const NAV_ITEMS = [
   { href: "#contact", id: "contact", label: "تواصل معنا" },
 ];
 
-export function BrokerHeader() {
+export function BrokerHeader({ homePrefix = false }: { homePrefix?: boolean } = {}) {
   const [scrolled, setScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState("home");
-  const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState(homePrefix ? "" : "home");
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const navHref = (hash: string) => (homePrefix ? `/${hash}` : hash);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
+
+    if (homePrefix) {
+      return () => {
+        window.removeEventListener("scroll", onScroll);
+      };
+    }
 
     const elements = NAV_ITEMS.map((i) => document.getElementById(i.id)).filter(
       (el): el is HTMLElement => Boolean(el)
@@ -191,21 +200,21 @@ export function BrokerHeader() {
       window.removeEventListener("scroll", onScroll);
       observer.disconnect();
     };
-  }, []);
+  }, [homePrefix]);
 
   useEffect(() => {
-    if (!mobileOpen) return;
+    if (!menuOpen) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setMobileOpen(false);
+      if (e.key === "Escape") setMenuOpen(false);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [mobileOpen]);
+  }, [menuOpen]);
 
   return (
     <header className={`aj-header ${scrolled ? "is-scrolled" : ""}`}>
       <div className="aj-container aj-header-bar">
-        <a href="#home" className="aj-brand" aria-label="المخلّص الجمركي اليمني">
+        <Link href={homePrefix ? "/" : "#home"} className="aj-brand" aria-label="المخلّص الجمركي اليمني">
           <div className="aj-brand-seal">
             <Image
               src="/icons/logo.svg"
@@ -220,17 +229,17 @@ export function BrokerHeader() {
             <span className="aj-brand-ar">المخلّص الجمركي اليمني</span>
             <span className="aj-brand-en">YEMEN CUSTOMS BROKER</span>
           </div>
-        </a>
+        </Link>
 
         <nav className="aj-nav" aria-label="التنقل الرئيسي">
           {NAV_ITEMS.map((item) => (
-            <a
+            <Link
               key={item.id}
-              href={item.href}
+              href={navHref(item.href)}
               className={activeSection === item.id ? "is-active" : ""}
             >
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -255,29 +264,29 @@ export function BrokerHeader() {
           <button
             type="button"
             className="aj-menu-btn"
-            aria-label={mobileOpen ? "إغلاق القائمة" : "فتح القائمة"}
-            aria-expanded={mobileOpen}
-            onClick={() => setMobileOpen((v) => !v)}
+            aria-label={menuOpen ? "إغلاق القائمة" : "فتح القائمة"}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((v) => !v)}
           >
-            {mobileOpen ? <CloseIcon /> : <MenuIcon />}
+            {menuOpen ? <CloseIcon /> : <MenuIcon />}
           </button>
         </div>
       </div>
 
       {/* Mobile Drawer */}
-      <div className={`aj-drawer ${mobileOpen ? "is-open" : ""}`} aria-hidden={!mobileOpen}>
+      <div className={`aj-drawer ${menuOpen ? "is-open" : ""}`} aria-hidden={!menuOpen}>
         <div className="aj-container aj-drawer-body">
           <nav className="aj-drawer-links" aria-label="قائمة الجوال">
             {NAV_ITEMS.map((item) => (
-              <a
+              <Link
                 key={item.id}
-                href={item.href}
+                href={navHref(item.href)}
                 className={activeSection === item.id ? "is-active" : ""}
-                onClick={() => setMobileOpen(false)}
+                onClick={() => setMenuOpen(false)}
               >
                 <span>{item.label}</span>
                 <ArrowLeftIcon />
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -289,7 +298,7 @@ export function BrokerHeader() {
               target="_blank"
               rel="noreferrer"
               className="aj-btn aj-btn-emerald"
-              onClick={() => setMobileOpen(false)}
+              onClick={() => setMenuOpen(false)}
             >
               <WhatsAppIcon />
               <span>محادثة واتساب</span>
@@ -298,7 +307,7 @@ export function BrokerHeader() {
               href={TELEPHONE}
               dir="ltr"
               className="aj-btn aj-btn-outline"
-              onClick={() => setMobileOpen(false)}
+              onClick={() => setMenuOpen(false)}
             >
               <PhoneIcon />
               <span>{PHONE_DISPLAY}</span>
@@ -324,6 +333,7 @@ type ServiceItem = {
   title: string;
   summary: string;
   bullets: string[];
+  href?: string;
   featured?: boolean;
 };
 
@@ -341,6 +351,7 @@ const SERVICES_LIST: ServiceItem[] = [
       "معقّب ووكيل جمركي ميداني",
       "متابعة معاملات جمركية فورية",
     ],
+    href: "/customs-clearance-containers",
     featured: true,
   },
   {
@@ -356,6 +367,7 @@ const SERVICES_LIST: ServiceItem[] = [
       "تنسيق الوكيل الملاحي وإذن التسليم",
       "تخليص الشحن الجوي والطرود السريعة",
     ],
+    href: "/customs-clearance-containers",
   },
   {
     id: "tariff-hs",
@@ -370,6 +382,7 @@ const SERVICES_LIST: ServiceItem[] = [
       "شفافية أسعار التخليص الجمركي",
       "تلافي فروقات التثمين والغرامات",
     ],
+    href: "/customs-duties-tariffs",
   },
   {
     id: "permits-exemptions",
@@ -384,6 +397,7 @@ const SERVICES_LIST: ServiceItem[] = [
       "مراجعة شهادات المنشأ والمطابقة",
       "تصاريح المواد الغذائية والطبية",
     ],
+    href: "/customs-declarations-permits",
   },
   {
     id: "vehicles-equipment",
@@ -398,6 +412,7 @@ const SERVICES_LIST: ServiceItem[] = [
       "أولوية فسح للمواد الغذائية والطبية",
       "تخليص الإلكترونيات ومواد البناء",
     ],
+    href: "/customs-clearance-containers",
   },
   {
     id: "transit-logistics",
@@ -412,6 +427,7 @@ const SERVICES_LIST: ServiceItem[] = [
       "إجراءات الترانزيت والنقل اللوجستي",
       "إشراف مخلص جمركي معتمد",
     ],
+    href: "/import-export-transit-yemen",
   },
 ];
 
@@ -507,17 +523,25 @@ export function ServiceCatalogMatrix() {
               ))}
             </ul>
 
-            <a
-              href={buildWhatsAppUrl(
-                `السلام عليكم المخلّص الجمركي اليمني (Yemen Customs Broker)، أرغب في الاستفسار عن خدمة: ${service.title}.`
+            <div className="aj-card-links-row">
+              <a
+                href={buildWhatsAppUrl(
+                  `السلام عليكم المخلّص الجمركي اليمني (Yemen Customs Broker)، أرغب في الاستفسار عن خدمة: ${service.title}.`
+                )}
+                target="_blank"
+                rel="noreferrer"
+                className="aj-card-link"
+              >
+                <span>اطلب عبر واتساب</span>
+                <ArrowLeftIcon />
+              </a>
+
+              {service.href && (
+                <Link href={service.href} className="aj-card-subpage-link">
+                  <span>صفحة التفاصيل</span>
+                </Link>
               )}
-              target="_blank"
-              rel="noreferrer"
-              className="aj-card-link"
-            >
-              <span>اطلب هذه الخدمة عبر واتساب</span>
-              <ArrowLeftIcon />
-            </a>
+            </div>
           </article>
         ))}
       </div>
@@ -896,6 +920,19 @@ const CUSTOMS_HUBS: HubItem[] = [
   },
 ];
 
+const HUB_SUBPAGE_MAP: Record<string, string> = {
+  hodeidah: "/hodeidah-port",
+  "aden-port": "/aden-port",
+  salif: "/salif-port",
+  mukalla: "/mukalla-port",
+  shahn: "/shahn-port",
+  wadiah: "/wadiah-port",
+  sarfeet: "/sarfeet-port",
+  "sanaa-air": "/sanaa-airport",
+  "aden-air": "/aden-airport",
+  "seiyun-air": "/seiyun-airport",
+};
+
 const HUB_GROUPS: { id: HubGroup; label: string; count: number }[] = [
   { id: "sea", label: "الموانئ البحرية", count: 4 },
   { id: "land", label: "المنافذ البرية", count: 5 },
@@ -1055,6 +1092,15 @@ export function PortsDirectoryShowcase() {
                 <WhatsAppIcon />
                 <span>اطلب مخلصاً في {current.shortName}</span>
               </a>
+              {HUB_SUBPAGE_MAP[current.id] && (
+                <Link
+                  href={HUB_SUBPAGE_MAP[current.id]}
+                  className="aj-btn aj-btn-dark-outline"
+                >
+                  <span>الدليل التفصيلي</span>
+                  <ArrowLeftIcon />
+                </Link>
+              )}
               <a href={TELEPHONE} className="aj-btn aj-btn-dark-outline" dir="ltr">
                 <PhoneIcon />
                 <span>{PHONE_DISPLAY}</span>

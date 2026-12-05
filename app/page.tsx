@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   BrokerHeader,
   CustomsFaqAccordion,
@@ -7,6 +8,7 @@ import {
   ServiceCatalogMatrix,
   WorkflowAndDocsStudio,
 } from "./components/CustomsInteractive";
+import { getSubpagesByCategory } from "./data/subpages";
 
 const PHONE_INTL = "967773234398";
 const PHONE_DISPLAY = "+967 773 234 398";
@@ -93,6 +95,10 @@ const BROKER_PILLARS = [
 ];
 
 export default function Home() {
+  const seaportPages = getSubpagesByCategory("seaport");
+  const landAirPages = getSubpagesByCategory("land-air");
+  const servicePages = getSubpagesByCategory("service");
+
   return (
     <div className="aj-shell" dir="rtl">
       {/* Executive Header */}
@@ -432,6 +438,65 @@ export default function Home() {
             <CustomsInquiryDesk />
           </div>
         </section>
+
+        {/* 8.5 Complete Subpages Directory for Seamless Internal Navigation & SEO */}
+        <section className="aj-section aj-section-white aj-directory-band" id="directory">
+          <div className="aj-container">
+            <div className="aj-section-head aj-head-center">
+              <span className="aj-section-kicker">الأدلة والصفحات التفصيلية</span>
+              <h2>صفحات الموانئ والمنافذ والمطارات وخدمات التخليص الجمركي</h2>
+              <p>
+                انتقل مباشرةً إلى الصفحة التفصيلية لأي ميناء بحري أو منفذ بري أو
+                مطار دولي أو خدمة جمركية لمعرفة المستندات، الرسوم والتعرفة
+                الجمركية، وخطوات التخليص.
+              </p>
+            </div>
+
+            <div className="aj-directory-columns">
+              <div className="aj-directory-col">
+                <h3>الموانئ البحرية اليمنية</h3>
+                <ul>
+                  {seaportPages.map((item) => (
+                    <li key={item.slug}>
+                      <Link href={`/${item.slug}`}>
+                        <PinIcon />
+                        <span>{item.shortTitle}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="aj-directory-col">
+                <h3>المنافذ البرية والمطارات الدولية</h3>
+                <ul>
+                  {landAirPages.map((item) => (
+                    <li key={item.slug}>
+                      <Link href={`/${item.slug}`}>
+                        <PinIcon />
+                        <span>{item.shortTitle}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="aj-directory-col">
+                <h3>خدمات التخليص الجمركي المتخصصة</h3>
+                <ul>
+                  {servicePages.map((item) => (
+                    <li key={item.slug}>
+                      <Link href={`/${item.slug}`}>
+                        <PinIcon />
+                        <span>{item.shortTitle}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* 9. Obsidian Charcoal Executive Footer */}
@@ -463,43 +528,38 @@ export default function Home() {
             </div>
 
             <div>
-              <h3 className="aj-footer-title">الخدمات والأقسام</h3>
+              <h3 className="aj-footer-title">الخدمات الجمركية</h3>
               <ul className="aj-footer-list">
-                <li>
-                  <a href="#services">الخدمات الجمركية واللوجستية</a>
-                </li>
-                <li>
-                  <a href="#ports">الموانئ والمنافذ والمطارات</a>
-                </li>
-                <li>
-                  <a href="#workflow">خطوات التخليص وفحص المستندات</a>
-                </li>
-                <li>
-                  <a href="#about">عن المخلّص الجمركي اليمني</a>
-                </li>
-                <li>
-                  <a href="#faq">الأسئلة الشائعة والرسوم الجمركية</a>
-                </li>
+                {servicePages.map((item) => (
+                  <li key={`fs-${item.slug}`}>
+                    <Link href={`/${item.slug}`}>{item.shortTitle}</Link>
+                  </li>
+                ))}
               </ul>
             </div>
 
             <div>
-              <h3 className="aj-footer-title">التغطية الجمركية</h3>
+              <h3 className="aj-footer-title">الموانئ والمنافذ والمطارات</h3>
               <ul className="aj-footer-list">
                 <li>
-                  <a href="#ports">موانئ الحديدة وعدن والصليف والمكلا</a>
+                  <Link href="/hodeidah-port">التخليص الجمركي في ميناء الحديدة</Link>
                 </li>
                 <li>
-                  <a href="#ports">منافذ شحن والوديعة وصرفيت</a>
+                  <Link href="/aden-port">التخليص الجمركي في ميناء عدن</Link>
                 </li>
                 <li>
-                  <a href="#ports">منفذ طوال ومنفذ علب</a>
+                  <Link href="/salif-port">ميناء الصليف</Link>{" "}•{" "}
+                  <Link href="/mukalla-port">ميناء المكلا</Link>
                 </li>
                 <li>
-                  <a href="#ports">مطارات صنعاء وعدن وسيئون</a>
+                  <Link href="/wadiah-port">منفذ الوديعة</Link>{" "}•{" "}
+                  <Link href="/shahn-port">منفذ شحن</Link>{" "}•{" "}
+                  <Link href="/sarfeet-port">منفذ صرفيت</Link>
                 </li>
                 <li>
-                  <a href="#ports">جمارك ذمار وعفار ودمت والراهدة والحزم</a>
+                  <Link href="/sanaa-airport">مطار صنعاء</Link>{" "}•{" "}
+                  <Link href="/aden-airport">مطار عدن</Link>{" "}•{" "}
+                  <Link href="/seiyun-airport">مطار سيئون</Link>
                 </li>
               </ul>
             </div>
