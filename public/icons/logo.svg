@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17346D"/>
+      <stop offset="100%" stop-color="#07132C"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="24" y1="22" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9C54"/>
+      <stop offset="100%" stop-color="#E86B1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#bgGrad)"/>
+  <path d="M60 16L94 29V57C94 79 79.5 96.5 60 104C40.5 96.5 26 79 26 57V29L60 16Z" stroke="url(#orangeGrad)" stroke-width="4.5" fill="rgba(232,107,26,0.08)"/>
+  <path d="M36 67H84L77.5 81H42.5L36 67Z" fill="url(#orangeGrad)"/>
+  <rect x="44" y="45" width="32" height="17" rx="2.5" fill="#FF9C54"/>
+  <rect x="52" y="35" width="16" height="10" rx="2" fill="#FFFFFF"/>
+  <path d="M60 25V35" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M34 89C42 85 50 85 60 89C70 93 78 93 86 89" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
