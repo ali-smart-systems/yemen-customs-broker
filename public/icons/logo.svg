@@ -12,10 +12,11 @@
   </defs>
   <rect width="120" height="120" rx="22" fill="url(#emeraldBg)"/>
   <rect x="7" y="7" width="106" height="106" rx="16" stroke="url(#brassGold)" stroke-width="1.5" stroke-opacity="0.45"/>
-  <!-- Architectural Octagonal Seal -->
-  <path d="M40 20H80L100 40V80L80 100H40L20 80V40L40 20Z" stroke="url(#brassGold)" stroke-width="3.5" fill="rgba(201,154,69,0.08)"/>
-  <!-- Stylized Geometric Al-Jumaili Emblem (J + Maritime Container Crest) -->
-  <path d="M42 42H78L72 52H54V66C54 71.5 58 75 64 75C69.5 75 74 71.5 75.5 66H85C83 77.5 74.5 84.5 63.5 84.5C51 84.5 42.5 76.5 42.5 64.5V42Z" fill="url(#brassGold)"/>
-  <circle cx="66" cy="61" r="4.5" fill="#F0CE86"/>
-  <path d="M35 92H85" stroke="#5EE0B2" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Architectural Octagonal Customs Seal -->
+  <path d="M40 20H80L100 40V80L80 100H40L20 80V40L40 20Z" stroke="url(#brassGold)" stroke-width="3.2" fill="rgba(201,154,69,0.08)"/>
+  <!-- Yemen Customs Broker Emblem: Geometric Maritime Compass & Cargo Crest -->
+  <path d="M60 28L70 50L92 60L70 70L60 92L50 70L28 60L50 50L60 28Z" stroke="url(#brassGold)" stroke-width="3" fill="rgba(201,154,69,0.16)" stroke-linejoin="round"/>
+  <circle cx="60" cy="60" r="10" fill="url(#brassGold)"/>
+  <circle cx="60" cy="60" r="4.2" fill="#091714"/>
+  <path d="M38 92H82" stroke="#5EE0B2" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.75"/>
 </svg>

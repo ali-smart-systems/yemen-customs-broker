@@ -1,8 +1,8 @@
 import Image from "next/image";
 import {
-  AlJumailiHeader,
+  BrokerHeader,
   CustomsFaqAccordion,
-  JumailiInquiryDesk,
+  CustomsInquiryDesk,
   PortsDirectoryShowcase,
   ServiceCatalogMatrix,
   WorkflowAndDocsStudio,
@@ -57,40 +57,38 @@ function ArrowLeftIcon() {
 }
 
 const MARQUEE_TAGS = [
-  "ميناء الحديدة البحري",
-  "جمارك ذمار",
-  "منفذ عفار",
-  "منفذ دمت",
-  "منفذ الراهدة",
-  "جمارك الحزم",
-  "تخليص حاويات 20 و40 قدم",
-  "نظام ترميز HS Code",
-  "إعداد البيان الجمركي",
-  "تنسيق الوكيل الملاحي",
-  "تخليص شاحنات ومعدات",
-  "مواد غذائية ومواد بناء",
+  "ميناء الحديدة وعدن والصليف والمكلا",
+  "منافذ شحن والوديعة وصرفيت وطوال وعلب",
+  "مطار صنعاء وعدن وسيئون",
+  "تخليص جمركي سريع ومعتمد",
+  "حساب الرسوم والتعرفة الجمركية",
+  "استخراج البيانات والتصاريح والإعفاءات",
+  "تخليص الحاويات والسيارات والمعدات",
+  "مواد غذائية وطبية وإلكترونيات",
+  "الاستيراد والتصدير والترانزيت",
+  "جمارك ذمار وعفار ودمت والراهدة والحزم",
 ];
 
-const JUMAILI_PILLARS = [
+const BROKER_PILLARS = [
   {
-    code: "A1",
-    title: "خبرة عملية في الموانئ والمنافذ اليمنية",
-    text: "معرفة ميدانية دقيقة بمتطلبات ميناء الحديدة وجمارك ذمار وعفار ودمت والراهدة والحزم لتجنيب شحنتك أي توقف.",
+    code: "01",
+    title: "أفضل مخلص ووكيل جمركي معتمد في اليمن",
+    text: "خبرة ميدانية واسعة في لوائح الجمارك اليمنية تضمن لك تخليصاً جمركياً سريعاً عبر الموانئ البحرية والمنافذ البرية والمطارات الدولية.",
   },
   {
-    code: "A2",
-    title: "دقة في تصنيف HS Code والبيان الجمركي",
-    text: "نحرص على مطابقة أوصاف البضاعة وتحديد البند الجمركي الصحيح وتوضيح الرسوم الجمركية قبل البدء.",
+    code: "02",
+    title: "دقة في حساب الرسوم والتعرفة الجمركية",
+    text: "تصنيف سليم للبضائع وفق نظام HS Code مع وضوح مسبق لأسعار التخليص الجمركي في اليمن وتفادي أي غرامات أو فروقات تثمين.",
   },
   {
-    code: "A3",
-    title: "تنسيق مباشر مع الوكيل الملاحي والميدان",
-    text: "متابعة حثيثة لإذن التسليم والمعاينة والترسيم لتقليل أيام الأرضيات وتسريع خروج الحاويات والشاحنات.",
+    code: "03",
+    title: "استخراج البيانات والتصاريح والإعفاءات الجمركية",
+    text: "نستكمل شهادات المنشأ والتصاريح الرقابية والإعفاءات الجمركية للمواد الغذائية والطبية والمعدات والسيارات والإلكترونيات.",
   },
   {
-    code: "A4",
-    title: "شفافية وتواصل مباشر مع مكتب الجميلي",
-    text: "خط تواصل فوري عبر الهاتف وواتساب مع المخلص المسؤول في ذمار لتلقي تحديثات واضحة في كل خطوة.",
+    code: "04",
+    title: "خدمات الاستيراد والتصدير والترانزيت والنقل اللوجستي",
+    text: "متابعة متكاملة للشحن البحري والبري والجوي وتنسيق الوكيل الملاحي والنقل اللوجستي حتى وصول البضاعة لمستودعك بأمان.",
   },
 ];
 
@@ -98,10 +96,10 @@ export default function Home() {
   return (
     <div className="aj-shell" dir="rtl">
       {/* Executive Header */}
-      <AlJumailiHeader />
+      <BrokerHeader />
 
       <main>
-        {/* 1. Editorial Split Architectural Hero (Warm Ivory + Framed Emerald Visual) */}
+        {/* 1. Editorial Split Architectural Hero */}
         <section className="aj-hero" id="home">
           <div className="aj-hero-pattern" aria-hidden="true" />
 
@@ -109,34 +107,35 @@ export default function Home() {
             <div className="aj-hero-copy">
               <div className="aj-hero-kicker">
                 <span className="aj-live-dot" />
-                <span>مكتب الجميلي للتخليص الجمركي والخدمات اللوجستية • ذمار – اليمن</span>
+                <span>المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية</span>
               </div>
 
               <h1>
-                <span className="aj-hero-brand-line">مكتب الجميلي</span>
-                مخلصك الجمركي المعتمد لتخليص{" "}
-                <span className="aj-gold-underline">الحاويات والبضائع</span> في اليمن
+                <span className="aj-hero-brand-line">المخلّص الجمركي اليمني</span>
+                تخليص جمركي سريع ومعتمد عبر{" "}
+                <span className="aj-gold-underline">موانئ ومنافذ ومطارات</span> اليمن
               </h1>
 
               <p className="aj-hero-lead">
-                نقدّم في <strong>مكتب الجميلي (Al-Jumaili Customs Office)</strong>{" "}
-                خدمات شحن وتخليص جمركي متكاملة لعمليات الاستيراد والتصدير في اليمن؛
-                من إعداد البيان الجمركي وتصنيف البضائع وفق نظام ترميز{" "}
-                <strong dir="ltr">HS Code</strong> وتنسيق الوكيل الملاحي، حتى الفسح
-                الجمركي عبر ميناء الحديدة وجمارك ذمار ومنفذ عفار ودمت والراهدة والحزم.
+                يقدّم <strong>المخلّص الجمركي اليمني (Yemen Customs Broker)</strong>{" "}
+                كافة خدمات التخليص الجمركي والوساطة والتعقيب الجمركي للشحن البحري
+                والبري والجوي في الجمارك اليمنية؛ من تخليص الحاويات والبضائع
+                التجارية والسيارات والمعدات الثقيلة والمواد الغذائية والطبية
+                والإلكترونيات، إلى حساب الرسوم الجمركية والتعرفة الجمركية واستخراج
+                البيانات الجمركية والتصاريح والإعفاءات وشهادات المنشأ.
               </p>
 
               <div className="aj-hero-cta-row">
                 <a
                   href={`${WHATSAPP_URL}?text=${encodeURIComponent(
-                    "السلام عليكم مكتب الجميلي للتخليص الجمركي، أرغب في طلب خدمة تخليص جمركي."
+                    "السلام عليكم المخلّص الجمركي اليمني (Yemen Customs Broker)، أرغب في طلب خدمة تخليص جمركي."
                   )}`}
                   target="_blank"
                   rel="noreferrer"
                   className="aj-btn aj-btn-emerald aj-btn-lg"
                 >
                   <WhatsAppIcon />
-                  <span>تواصل مع مكتب الجميلي</span>
+                  <span>تواصل مع المخلّص الجمركي</span>
                 </a>
 
                 <a
@@ -151,18 +150,18 @@ export default function Home() {
 
               <div className="aj-hero-metrics">
                 <div className="aj-metric-block">
-                  <strong dir="ltr">06</strong>
-                  <span>موانئ ومنافذ جمركية مغطاة في اليمن</span>
+                  <strong>بحري • بري • جوي</strong>
+                  <span>تغطية الموانئ والمنافذ البرية والمطارات الدولية</span>
                 </div>
                 <div className="aj-metric-divider" aria-hidden="true" />
                 <div className="aj-metric-block">
                   <strong>HS Code</strong>
-                  <span>تصنيف دقيق وتقدير مسبق للرسوم الجمركية</span>
+                  <span>حساب الرسوم الجمركية والتعرفة بدقة وشفافية</span>
                 </div>
                 <div className="aj-metric-divider" aria-hidden="true" />
                 <div className="aj-metric-block">
-                  <strong>مباشر</strong>
-                  <span>إشراف ميداني من مكتب ذمار المركزي</span>
+                  <strong>معتمد وسريع</strong>
+                  <span>معقّب ووسيط جمركي لخدمات الاستيراد والتصدير والترانزيت</span>
                 </div>
               </div>
             </div>
@@ -173,7 +172,7 @@ export default function Home() {
                 <div className="aj-hero-photo-wrap">
                   <Image
                     src="/images/hero-maritime-port.jpg"
-                    alt="ميناء بحري وحاويات شحن للتخليص الجمركي بإشراف مكتب الجميلي في اليمن"
+                    alt="ميناء بحري وحاويات شحن للتخليص الجمركي في اليمن - المخلّص الجمركي اليمني"
                     fill
                     priority
                     quality={88}
@@ -183,32 +182,32 @@ export default function Home() {
                   <div className="aj-hero-photo-overlay" />
 
                   <div className="aj-hero-top-tag">
-                    <span>AL-JUMAILI CUSTOMS OFFICE</span>
+                    <span>YEMEN CUSTOMS BROKER</span>
                     <span>•</span>
-                    <span>YEMEN</span>
+                    <span>CERTIFIED</span>
                   </div>
 
                   {/* Embedded Executive Operations Card */}
                   <div className="aj-hero-floating-card">
                     <div className="aj-floating-card-head">
                       <div>
-                        <span className="aj-floating-eyebrow">نطاق التخليص المعتمد</span>
-                        <strong>ميناء الحديدة و5 منافذ جمركية</strong>
+                        <span className="aj-floating-eyebrow">شبكة التخليص الجمركي الشاملة</span>
+                        <strong>الموانئ والمنافذ والمطارات اليمنية</strong>
                       </div>
-                      <span className="aj-gold-tag">وساطة معتمدة</span>
+                      <span className="aj-gold-tag">تخليص سريع</span>
                     </div>
 
                     <div className="aj-floating-hubs">
-                      <span>ميناء الحديدة</span>
-                      <span>جمارك ذمار</span>
-                      <span>منفذ عفار</span>
-                      <span>منفذ دمت</span>
-                      <span>منفذ الراهدة</span>
-                      <span>جمارك الحزم</span>
+                      <span>ميناء الحديدة وعدن</span>
+                      <span>الصليف والمكلا</span>
+                      <span>شحن والوديعة</span>
+                      <span>صرفيت وطوال وعلب</span>
+                      <span>مطارات صنعاء وعدن وسيئون</span>
+                      <span>ذمار وعفار ودمت</span>
                     </div>
 
                     <a href="#contact" className="aj-floating-action">
-                      <span>ابدأ تجهيز طلب التخليص الجمركي الآن</span>
+                      <span>جهّز طلب التخليص الجمركي وتواصل الآن</span>
                       <ArrowLeftIcon />
                     </a>
                   </div>
@@ -219,7 +218,7 @@ export default function Home() {
         </section>
 
         {/* 2. Deep Emerald Capability Strip */}
-        <div className="aj-capability-band" aria-label="أبرز خدمات ومنافذ مكتب الجميلي">
+        <div className="aj-capability-band" aria-label="أبرز خدمات ومنافذ المخلّص الجمركي اليمني">
           <div className="aj-container aj-capability-inner">
             {MARQUEE_TAGS.map((tag) => (
               <span key={tag} className="aj-capability-item">
@@ -235,14 +234,13 @@ export default function Home() {
           <div className="aj-container">
             <div className="aj-section-head aj-head-split">
               <div>
-                <span className="aj-section-kicker">خدمات مكتب الجميلي</span>
-                <h2>منظومة متكاملة للتخليص الجمركي والخدمات اللوجستية</h2>
+                <span className="aj-section-kicker">خدمات جمركية ولوجستية متكاملة</span>
+                <h2>حلول التخليص الجمركي والاستيراد والتصدير والترانزيت في اليمن</h2>
               </div>
               <p>
-                نوفّر للتجار والمستوردين حلولاً شاملة تشمل إعداد البيان الجمركي،
-                تخليص الحاويات والشاحنات، تنسيق الوكيل الملاحي، وتصنيف البضائع بنظام{" "}
-                <span dir="ltr">HS Code</span> لإنهاء معاملات الاستيراد والتصدير بثقة
-                ووضوح.
+                نوفّر للتجار والشركات والأفراد منظومة متكاملة لإنجاز كافة المعاملات
+                الجمركية عبر فريق من المخلصين الجمركيين المعتمدين؛ من استخراج البيانات
+                الجمركية وحساب الرسوم والتعرفة الجمركية حتى النقل اللوجستي وتخليص الجمارك.
               </p>
             </div>
 
@@ -250,18 +248,18 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 4. Master-Detail Customs Ports & Checkpoints Directory (Deep Emerald Section) */}
+        {/* 4. Master-Detail Ports, Land Crossings, Airports & Internal Centers */}
         <section className="aj-section aj-section-emerald" id="ports">
           <div className="aj-container">
             <div className="aj-section-head aj-head-light aj-head-split">
               <div>
-                <span className="aj-section-kicker is-gold">الموانئ والمنافذ المعتمدة</span>
-                <h2>نطاق عمل مكتب الجميلي عبر موانئ ومراكز اليمن</h2>
+                <span className="aj-section-kicker is-gold">شبكة التغطية الجمركية في اليمن</span>
+                <h2>الموانئ البحرية والمنافذ البرية والمطارات الدولية</h2>
               </div>
               <p>
-                اختر الميناء أو المركز الجمركي من القائمة لاستعراض تفاصيل خدمات
-                التخليص، أنواع البضائع المغطاة، وآلية متابعة المعاملات الجمركية في كل
-                موقع.
+                استعرض تفاصيل التخليص الجمركي في ميناء الحديدة وميناء عدن وميناء
+                الصليف وميناء المكلا، ومنافذ شحن والوديعة وصرفيت وطوال وعلب، ومطار
+                صنعاء الدولي ومطار عدن الدولي ومطار سيئون والمراكز الجمركية الداخلية.
               </p>
             </div>
 
@@ -270,9 +268,9 @@ export default function Home() {
             <div className="aj-disclaimer-bar">
               <ShieldCheckIcon />
               <p>
-                تخضع إجراءات التخليص والرسوم الجمركية والاشتراطات الرقابية لطبيعة
-                كل بضاعة والأنظمة المعمول بها في الميناء أو المركز الجمركي. يُنصح
-                بالتواصل مع مكتب الجميلي قبل الشحن لمراجعة الوثائق وتأكيد المتطلبات.
+                تختلف متطلبات التخليص الجمركي والرسوم والتعرفة الجمركية وإمكانية
+                العبور حسب نوع البضاعة ولوائح الجمارك اليمنية في كل ميناء أو منفذ أو
+                مطار. يُرجى التواصل معنا قبل الشحن لتأكيد المتطلبات وتفادي أي تأخير.
               </p>
             </div>
           </div>
@@ -282,11 +280,11 @@ export default function Home() {
         <section className="aj-section aj-section-white" id="workflow">
           <div className="aj-container">
             <div className="aj-section-head aj-head-center">
-              <span className="aj-section-kicker">خطوات التخليص وفحص المستندات</span>
-              <h2>كيف يُنجز مكتب الجميلي معاملتك الجمركية خطوة بخطوة؟</h2>
+              <span className="aj-section-kicker">آلية العمل وفحص الوثائق</span>
+              <h2>خطوات إنجاز معاملات التخليص الجمركي مع المخلّص الجمركي اليمني</h2>
               <p>
-                اتبع المسار الواضح أدناه، واستخدم فاحص جاهزية المستندات التفاعلي
-                لمعرفة الأوراق المكتملة لديك قبل إرسالها إلى المخلص الجمركي.
+                مسار عمل واضح يبدأ من تدقيق المستندات وحساب الرسوم الجمركية وحتى
+                إصدار إذن الفسح والنقل اللوجستي، مع أداة تفاعلية لفحص جاهزية أوراق شحنتك.
               </p>
             </div>
 
@@ -294,27 +292,26 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 6. About Al-Jumaili Customs Office */}
+        {/* 6. About Yemen Customs Broker */}
         <section className="aj-section aj-section-ivory" id="about">
           <div className="aj-container aj-about-layout">
             <div className="aj-about-story">
-              <span className="aj-section-kicker">عن مكتب الجميلي</span>
-              <h2>شريك موثوق للتجار والمستوردين في الاستيراد والتصدير باليمن</h2>
+              <span className="aj-section-kicker">عن المخلّص الجمركي اليمني</span>
+              <h2>وسيط ووكيل جمركي معتمد يمنح تجارتك السرعة والأمان</h2>
               <p>
-                يعمل <strong>مكتب الجميلي للتخليص الجمركي والخدمات اللوجستية</strong>{" "}
-                انطلاقاً من مقره الرئيسي في محافظة ذمار كوسيط ومخلص جمركي معتمد
-                يتولى متابعة معاملات التخليص في ميناء الحديدة والمراكز الجمركية
-                الرئيسية (ذمار، عفار، دمت، الراهدة، الحزم).
+                يمثّل <strong>المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية</strong>{" "}
+                شريكاً موثوقاً لكل من يبحث عن شركة تخليص جمركي في اليمن أو أفضل مخلص
+                جمركي معتمد لمتابعة معاملات الجمارك اليمنية بدقة واحترافية عالية.
               </p>
               <p>
-                نركّز على حماية مصالح العميل عبر الفحص المبكر للفواتير وبوليصة الشحن،
-                وتدقيق رموز <strong dir="ltr">HS Code</strong>، والتنسيق الفعّال مع
-                الوكيل الملاحي والجهات المختصة لتخليص المواد الغذائية، مواد البناء،
-                المعدات، الشاحنات، والحاويات بأعلى درجات الالتزام والدقة.
+                نغطي إجراءات الشحن البحري والبري والجوي ونُنجز تخليص الحاويات والبضائع
+                التجارية والسيارات والمعدات الثقيلة والمواد الغذائية والطبية
+                والإلكترونيات، مع التزام كامل بشفافية أسعار التخليص الجمركي في اليمن
+                ودقة استخراج البيانات الجمركية والتصاريح والإعفاءات وشهادات المنشأ.
               </p>
 
               <div className="aj-pillars-grid">
-                {JUMAILI_PILLARS.map((pillar) => (
+                {BROKER_PILLARS.map((pillar) => (
                   <div key={pillar.code} className="aj-pillar-card">
                     <span className="aj-pillar-code" dir="ltr">
                       {pillar.code}
@@ -330,7 +327,7 @@ export default function Home() {
               <div className="aj-about-photo-card">
                 <Image
                   src="/images/customs-containers-hub.jpg"
-                  alt="ساحة حاويات وشحن لوجستي يخدمها مكتب الجميلي للتخليص الجمركي"
+                  alt="ساحة حاويات ولوجستيات للتخليص الجمركي في اليمن"
                   fill
                   sizes="(max-width: 960px) 100vw, 44vw"
                   className="aj-about-img"
@@ -340,12 +337,12 @@ export default function Home() {
                 <div className="aj-about-stamp">
                   <div className="aj-about-stamp-top">
                     <PinIcon />
-                    <span>ذمار – الجمهورية اليمنية</span>
+                    <span>الجمهورية اليمنية • خدمات جمركية شاملة</span>
                   </div>
-                  <strong>مكتب الجميلي للتخليص الجمركي</strong>
+                  <strong>المخلّص الجمركي اليمني</strong>
                   <p>
-                    Al-Jumaili Customs Office • إشراف مباشر، تدقيق مستندات، ومتابعة
-                    ميدانية حتى الفسح والتسليم.
+                    Yemen Customs Broker • وسيط ووكيل ومعقّب جمركي معتمد لإنهاء
+                    كافة المعاملات الجمركية واللوجستية بثقة ووضوح.
                   </p>
                 </div>
               </div>
@@ -357,23 +354,23 @@ export default function Home() {
         <section className="aj-section aj-section-white" id="faq">
           <div className="aj-container aj-faq-layout">
             <div className="aj-faq-sidebar">
-              <span className="aj-section-kicker">إجابات واضحة للمستوردين</span>
-              <h2>الأسئلة الشائعة حول التخليص الجمركي في اليمن</h2>
+              <span className="aj-section-kicker">دليل المستوردين والتجار</span>
+              <h2>الأسئلة الشائعة حول التخليص والجمارك اليمنية</h2>
               <p>
-                جمعنا لك أكثر الاستفسارات تداولاً حول المستندات، الرسوم الجمركية،
-                نظام <span dir="ltr">HS Code</span>، وتخليص الحاويات والبضائع في
-                ميناء الحديدة والمنافذ الجمركية.
+                إجابات واضحة حول اختيار أفضل مخلص جمركي في اليمن، وحساب الرسوم
+                والتعرفة الجمركية، وأسعار التخليص الجمركي، وتخليص الشحنات عبر الموانئ
+                والمنافذ البرية والمطارات الدولية.
               </p>
               <a
                 href={`${WHATSAPP_URL}?text=${encodeURIComponent(
-                  "السلام عليكم مكتب الجميلي للتخليص الجمركي، لدي سؤال خاص حول إجراءات التخليص الجمركي."
+                  "السلام عليكم المخلّص الجمركي اليمني، لدي استفسار حول إجراءات ورسوم التخليص الجمركي في اليمن."
                 )}`}
                 target="_blank"
                 rel="noreferrer"
                 className="aj-btn aj-btn-emerald"
               >
                 <WhatsAppIcon />
-                <span>اطرح سؤالك على المخلص</span>
+                <span>استشر المخلّص الجمركي مباشرة</span>
               </a>
             </div>
 
@@ -385,12 +382,13 @@ export default function Home() {
         <section className="aj-section aj-section-contact" id="contact">
           <div className="aj-container aj-contact-grid">
             <div className="aj-contact-info">
-              <span className="aj-section-kicker is-gold">تواصل مباشر مع المكتب</span>
-              <h2>ابدأ إجراءات تخليص شحنتك مع مكتب الجميلي اليوم</h2>
+              <span className="aj-section-kicker is-gold">أرقام التواصل المباشر</span>
+              <h2>تواصل مع المخلّص الجمركي اليمني وابدأ تخليص شحنتك الآن</h2>
               <p>
-                سواء كانت لديك حاوية قادمة إلى ميناء الحديدة أو شحنة برية عبر جمارك
-                ذمار أو عفار أو دمت أو الراهدة أو الحزم، فريقنا جاهز لمراجعة أوراقك
-                وتولي كامل المعاملة الجمركية بكل أمانة ووضوح.
+                إن كنت تبحث عن أرقام مخلصين جمركيين في اليمن لمتابعة شحنة بحرية أو
+                برية أو جوية، حدّد الميناء أو المنفذ أو المطار ونوع البضاعة من
+                البطاقة المقابلة، أو اتصل بنا مباشرة لتقديم استشارة فورية ومراجعة
+                مستنداتك.
               </p>
 
               <div className="aj-contact-cards">
@@ -414,8 +412,8 @@ export default function Home() {
                     <WhatsAppIcon />
                   </div>
                   <div>
-                    <span>واتساب مكتب الجميلي</span>
-                    <strong>استقبال المستندات والطلبات فوراً</strong>
+                    <span>واتساب المخلّص الجمركي اليمني</span>
+                    <strong>استقبال بوليصة الشحن والفواتير فوراً</strong>
                   </div>
                 </a>
 
@@ -424,14 +422,14 @@ export default function Home() {
                     <PinIcon />
                   </div>
                   <div>
-                    <span>المقر الرئيسي للمكتب</span>
-                    <strong>محافظة ذمار – الجمهورية اليمنية</strong>
+                    <span>نطاق الخدمات الجمركية</span>
+                    <strong>الجمهورية اليمنية – الموانئ والمنافذ والمطارات</strong>
                   </div>
                 </div>
               </div>
             </div>
 
-            <JumailiInquiryDesk />
+            <CustomsInquiryDesk />
           </div>
         </section>
       </main>
@@ -445,63 +443,62 @@ export default function Home() {
                 <div className="aj-brand-seal aj-brand-seal-footer">
                   <Image
                     src="/icons/logo.svg"
-                    alt="شعار مكتب الجميلي للتخليص الجمركي"
+                    alt="شعار المخلّص الجمركي اليمني"
                     width={44}
                     height={44}
                   />
                 </div>
                 <div className="aj-brand-text">
-                  <span className="aj-brand-ar is-light">مكتب الجميلي</span>
-                  <span className="aj-brand-en is-gold">
-                    AL-JUMAILI CUSTOMS OFFICE
-                  </span>
+                  <span className="aj-brand-ar is-light">المخلّص الجمركي اليمني</span>
+                  <span className="aj-brand-en is-gold">YEMEN CUSTOMS BROKER</span>
                 </div>
               </a>
               <p>
-                مكتب الجميلي للتخليص الجمركي والخدمات اللوجستية في اليمن — مخلص
-                جمركي معتمد لتخليص الحاويات والبضائع والشاحنات والمعدات والمواد
-                الغذائية ومواد البناء عبر ميناء الحديدة والمراكز الجمركية الرئيسية.
+                المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية — وسيط
+                ووكيل ومعقّب جمركي معتمد لإنهاء معاملات التخليص الجمركي والاستيراد
+                والتصدير والترانزيت والنقل اللوجستي عبر كافة موانئ ومنافذ ومطارات
+                اليمن.
               </p>
             </div>
 
             <div>
-              <h3 className="aj-footer-title">أقسام الموقع</h3>
+              <h3 className="aj-footer-title">الخدمات والأقسام</h3>
               <ul className="aj-footer-list">
                 <li>
                   <a href="#services">الخدمات الجمركية واللوجستية</a>
                 </li>
                 <li>
-                  <a href="#ports">الموانئ والمنافذ المعتمدة</a>
+                  <a href="#ports">الموانئ والمنافذ والمطارات</a>
                 </li>
                 <li>
-                  <a href="#workflow">خطوات التخليص وفحص الأوراق</a>
+                  <a href="#workflow">خطوات التخليص وفحص المستندات</a>
                 </li>
                 <li>
-                  <a href="#about">عن مكتب الجميلي</a>
+                  <a href="#about">عن المخلّص الجمركي اليمني</a>
                 </li>
                 <li>
-                  <a href="#faq">الأسئلة الشائعة</a>
+                  <a href="#faq">الأسئلة الشائعة والرسوم الجمركية</a>
                 </li>
               </ul>
             </div>
 
             <div>
-              <h3 className="aj-footer-title">الموانئ والمنافذ</h3>
+              <h3 className="aj-footer-title">التغطية الجمركية</h3>
               <ul className="aj-footer-list">
                 <li>
-                  <a href="#ports">تخليص جمركي ميناء الحديدة</a>
+                  <a href="#ports">موانئ الحديدة وعدن والصليف والمكلا</a>
                 </li>
                 <li>
-                  <a href="#ports">جمارك ذمار (المقر الرئيسي)</a>
+                  <a href="#ports">منافذ شحن والوديعة وصرفيت</a>
                 </li>
                 <li>
-                  <a href="#ports">منفذ وجمارك عفار</a>
+                  <a href="#ports">منفذ طوال ومنفذ علب</a>
                 </li>
                 <li>
-                  <a href="#ports">منفذ وجمارك دمت</a>
+                  <a href="#ports">مطارات صنعاء وعدن وسيئون</a>
                 </li>
                 <li>
-                  <a href="#ports">منفذ الراهدة وجمارك الحزم</a>
+                  <a href="#ports">جمارك ذمار وعفار ودمت والراهدة والحزم</a>
                 </li>
               </ul>
             </div>
@@ -509,7 +506,7 @@ export default function Home() {
             <div>
               <h3 className="aj-footer-title">التواصل المباشر</h3>
               <ul className="aj-footer-list">
-                <li>ذمار – الجمهورية اليمنية</li>
+                <li>الجمهورية اليمنية • ذمار</li>
                 <li>
                   <a href={TELEPHONE_URL} dir="ltr" className="aj-footer-mono">
                     {PHONE_DISPLAY}
@@ -517,7 +514,7 @@ export default function Home() {
                 </li>
                 <li>
                   <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-                    واتساب مكتب الجميلي المباشر
+                    تواصل واتساب مباشر
                   </a>
                 </li>
                 <li dir="ltr" className="aj-footer-domain">
@@ -529,22 +526,22 @@ export default function Home() {
 
           <div className="aj-footer-bottom">
             <span>
-              © {new Date().getFullYear()} مكتب الجميلي للتخليص الجمركي (Al-Jumaili
-              Customs Office). جميع الحقوق محفوظة.
+              © {new Date().getFullYear()} المخلّص الجمركي اليمني (Yemen Customs
+              Broker). جميع الحقوق محفوظة.
             </span>
-            <span>تخليص جمركي اليمن • ميناء الحديدة • ذمار • عفار • دمت • الراهدة • الحزم</span>
+            <span>تخليص جمركي اليمن • الشحن البحري والبري والجوي • الخدمات اللوجستية</span>
           </div>
         </div>
       </footer>
 
       {/* Docked Floating Action Pill */}
-      <div className="aj-float-dock" aria-label="التواصل السريع مع مكتب الجميلي">
+      <div className="aj-float-dock" aria-label="التواصل السريع مع المخلّص الجمركي اليمني">
         <a
           href={WHATSAPP_URL}
           target="_blank"
           rel="noreferrer"
           className="aj-float-btn is-wa"
-          aria-label="تواصل عبر واتساب مكتب الجميلي"
+          aria-label="تواصل عبر واتساب المخلّص الجمركي اليمني"
         >
           <WhatsAppIcon />
           <span>واتساب</span>
@@ -552,7 +549,7 @@ export default function Home() {
         <a
           href={TELEPHONE_URL}
           className="aj-float-btn is-call"
-          aria-label="اتصال مباشر بمكتب الجميلي"
+          aria-label="اتصال مباشر بالمخلّص الجمركي اليمني"
         >
           <PhoneIcon />
           <span>اتصال</span>

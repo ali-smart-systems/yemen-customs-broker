@@ -1189,6 +1189,62 @@ a {
   gap: 20px;
 }
 
+.aj-port-group-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.aj-port-group-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  color: #cfe0da;
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.aj-port-group-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(201, 154, 69, 0.45);
+  color: var(--white);
+}
+
+.aj-port-group-btn.is-active {
+  background: linear-gradient(135deg, #e5be70, #c99a45);
+  border-color: transparent;
+  color: var(--emerald-950);
+  box-shadow: 0 8px 20px -6px rgba(201, 154, 69, 0.45);
+}
+
+.aj-port-group-count {
+  min-width: 22px;
+  height: 22px;
+  padding-inline: 5px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+}
+
+.aj-port-group-btn.is-active .aj-port-group-count {
+  background: rgba(7, 18, 15, 0.18);
+  color: var(--emerald-950);
+}
+
+.aj-all-hubs-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .aj-ports-master-detail {
   display: grid;
   grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.36fr);
@@ -1751,7 +1807,7 @@ a {
 }
 
 /* ===========================
-   7. About Al-Jumaili Story
+   7. About Yemen Customs Broker Story
 =========================== */
 
 .aj-about-layout {
