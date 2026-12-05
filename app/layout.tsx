@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "مكتب الجميلي للتخليص الجمركي والخدمات اللوجستية في اليمن (Al-Jumaili Customs Office) — مخلص جمركي معتمد لتخليص الحاويات والبضائع والشاحنات والمعدات والمواد الغذائية ومواد البناء عبر ميناء الحديدة وجمارك ذمار ومنفذ عفار ودمت والراهدة والحزم، مع إعداد البيان الجمركي وتصنيف HS Code وتنسيق الوكيل الملاحي. تواصل مباشر: +967773234389.",
+    "مكتب الجميلي للتخليص الجمركي والخدمات اللوجستية في اليمن (Al-Jumaili Customs Office) — مخلص جمركي معتمد لتخليص الحاويات والبضائع والشاحنات والمعدات والمواد الغذائية ومواد البناء عبر ميناء الحديدة وجمارك ذمار ومنفذ عفار ودمت والراهدة والحزم، مع إعداد البيان الجمركي وتصنيف HS Code وتنسيق الوكيل الملاحي. تواصل مباشر: +967773234398.",
 
   keywords: [
     "مكتب الجميلي",
@@ -127,7 +127,7 @@ const structuredData = {
         "Yemen Customs Broker",
       ],
       url: SITE_URL,
-      telephone: "+967773234389",
+      telephone: "+967773234398",
       image: `${SITE_URL}/images/hero-maritime-port.jpg`,
       logo: `${SITE_URL}/icons/logo.svg`,
       description:
@@ -149,7 +149,7 @@ const structuredData = {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+967773234389",
+        telephone: "+967773234398",
         contactType: "customer service",
         availableLanguage: ["Arabic", "English"],
       },

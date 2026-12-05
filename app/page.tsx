@@ -8,8 +8,8 @@ import {
   WorkflowAndDocsStudio,
 } from "./components/CustomsInteractive";
 
-const PHONE_INTL = "967773234389";
-const PHONE_DISPLAY = "+967 773 234 389";
+const PHONE_INTL = "967773234398";
+const PHONE_DISPLAY = "+967 773 234 398";
 const WHATSAPP_URL = `https://wa.me/${PHONE_INTL}`;
 const TELEPHONE_URL = `tel:+${PHONE_INTL}`;
 
