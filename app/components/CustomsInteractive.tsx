@@ -210,8 +210,9 @@ export function BrokerHeader() {
             <Image
               src="/icons/logo.svg"
               alt="شعار المخلّص الجمركي اليمني - Yemen Customs Broker"
-              width={44}
-              height={44}
+              width={46}
+              height={46}
+              className="w-[46px] h-[46px]"
               priority
             />
           </div>

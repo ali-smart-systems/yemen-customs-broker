@@ -444,8 +444,9 @@ export default function Home() {
                   <Image
                     src="/icons/logo.svg"
                     alt="شعار المخلّص الجمركي اليمني"
-                    width={44}
-                    height={44}
+                    width={46}
+                    height={46}
+                    className="w-[46px] h-[46px]"
                   />
                 </div>
                 <div className="aj-brand-text">
