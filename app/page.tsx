@@ -76,8 +76,8 @@ const MARQUEE_TAGS = [
 const BROKER_PILLARS = [
   {
     code: "01",
-    title: "أفضل مخلص ووكيل جمركي معتمد في شمال اليمن",
-    text: "خبرة ميدانية واسعة في لوائح الجمارك اليمنية تضمن لك تخليصاً جمركياً سريعاً عبر ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية.",
+    title: "أفضل مخلص ووكيل جمركي معتمد",
+    text: "خبرة ميدانية واسعة في لوائح الجمارك اليمنية تضمن لك تخليصاً جمركياً سريعاً عبر ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي وجمارك ذمار وعفار ودمت والراهدة والحزم.",
   },
   {
     code: "02",
@@ -115,21 +115,21 @@ export default function Home() {
             <div className="aj-hero-copy">
               <div className="aj-hero-kicker">
                 <span className="aj-live-dot" />
-                <span>المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية • شمال اليمن</span>
+                <span>المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية</span>
               </div>
 
               <h1>
                 <span className="aj-hero-brand-line">المخلّص الجمركي اليمني</span>
                 تخليص جمركي سريع ومعتمد عبر{" "}
-                <span className="aj-gold-underline">موانئ ومنافذ شمال اليمن</span>
+                <span className="aj-gold-underline">ميناء الحديدة والصليف ومطار صنعاء</span>
               </h1>
 
               <p className="aj-hero-lead">
                 يقدّم <strong>المخلّص الجمركي اليمني (Yemen Customs Broker)</strong>{" "}
                 كافة خدمات التخليص الجمركي والوساطة والتعقيب الجمركي للشحن البحري
-                والبري والجوي في شمال اليمن؛ عبر ميناء الحديدة وميناء الصليف ومطار
-                صنعاء الدولي وجمارك ذمار وعفار ودمت والراهدة والحزم، لخدمة التجار
-                والمستوردين في صنعاء والحديدة وذمار وإب وتعز وحجة وعمران وصعدة.
+                والبري والجوي عبر ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي
+                وجمارك ذمار وعفار ودمت والراهدة والحزم، لخدمة التجار والمستوردين في
+                صنعاء والحديدة وذمار وإب وتعز وحجة وعمران وصعدة.
               </p>
 
               <div className="aj-hero-cta-row">
@@ -168,7 +168,7 @@ export default function Home() {
                 <div className="aj-metric-divider" aria-hidden="true" />
                 <div className="aj-metric-block">
                   <strong>معتمد وسريع</strong>
-                  <span>وسيط ومعقّب جمركي في محافظات شمال اليمن</span>
+                  <span>وسيط ومعقّب جمركي لصنعاء والحديدة وذمار وإب وتعز وعمران</span>
                 </div>
               </div>
             </div>
@@ -179,7 +179,7 @@ export default function Home() {
                 <div className="aj-hero-photo-wrap">
                   <Image
                     src="/images/hero-maritime-port.jpg"
-                    alt="ميناء بحري وحاويات شحن للتخليص الجمركي في شمال اليمن - المخلّص الجمركي اليمني"
+                    alt="ميناء الحديدة وحاويات شحن للتخليص الجمركي - المخلّص الجمركي اليمني"
                     fill
                     priority
                     quality={88}
@@ -191,15 +191,15 @@ export default function Home() {
                   <div className="aj-hero-top-tag">
                     <span>YEMEN CUSTOMS BROKER</span>
                     <span>•</span>
-                    <span>NORTH YEMEN</span>
+                    <span>CERTIFIED</span>
                   </div>
 
                   {/* Embedded Executive Operations Card */}
                   <div className="aj-hero-floating-card">
                     <div className="aj-floating-card-head">
                       <div>
-                        <span className="aj-floating-eyebrow">نطاق التخليص المعتمد في شمال اليمن</span>
-                        <strong>موانئ البحر الأحمر ومطار صنعاء والمراكز</strong>
+                        <span className="aj-floating-eyebrow">الموانئ والمطار والمراكز المعتمدة</span>
+                        <strong>ميناء الحديدة والصليف ومطار صنعاء</strong>
                       </div>
                       <span className="aj-gold-tag">تخليص سريع</span>
                     </div>
@@ -210,7 +210,7 @@ export default function Home() {
                       <span>مطار صنعاء الدولي</span>
                       <span>جمارك ذمار وعفار</span>
                       <span>دمت والراهدة والحزم</span>
-                      <span>صنعاء • إب • تعز • عمران</span>
+                      <span>صنعاء • إب • تعز • عمران • حجة</span>
                     </div>
 
                     <a href="#contact" className="aj-floating-action">
@@ -225,7 +225,7 @@ export default function Home() {
         </section>
 
         {/* 2. Deep Emerald Capability Strip */}
-        <div className="aj-capability-band" aria-label="أبرز خدمات ومنافذ المخلّص الجمركي اليمني في شمال اليمن">
+        <div className="aj-capability-band" aria-label="أبرز خدمات ومنافذ المخلّص الجمركي اليمني">
           <div className="aj-container aj-capability-inner">
             {MARQUEE_TAGS.map((tag) => (
               <span key={tag} className="aj-capability-item">
@@ -242,7 +242,7 @@ export default function Home() {
             <div className="aj-section-head aj-head-split">
               <div>
                 <span className="aj-section-kicker">خدمات جمركية ولوجستية متكاملة</span>
-                <h2>حلول التخليص الجمركي والاستيراد والتصدير في شمال اليمن</h2>
+                <h2>حلول التخليص الجمركي والاستيراد والتصدير واللوجستيات</h2>
               </div>
               <p>
                 نوفّر للتجار والشركات والأفراد في صنعاء والحديدة وذمار وإب وتعز
@@ -256,13 +256,13 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 4. Master-Detail Northern Yemen Ports, Airport & Customs Centers */}
+        {/* 4. Master-Detail Ports, Airport & Customs Centers */}
         <section className="aj-section aj-section-emerald" id="ports">
           <div className="aj-container">
             <div className="aj-section-head aj-head-light aj-head-split">
               <div>
-                <span className="aj-section-kicker is-gold">نطاق التغطية في شمال اليمن</span>
-                <h2>موانئ البحر الأحمر ومطار صنعاء والمراكز الجمركية</h2>
+                <span className="aj-section-kicker is-gold">الموانئ والمطار والمراكز الجمركية</span>
+                <h2>ميناء الحديدة والصليف ومطار صنعاء والمراكز الجمركية</h2>
               </div>
               <p>
                 استعرض تفاصيل التخليص الجمركي في ميناء الحديدة وميناء الصليف ومطار
@@ -307,7 +307,7 @@ export default function Home() {
           <div className="aj-container aj-about-layout">
             <div className="aj-about-story">
               <span className="aj-section-kicker">عن المخلّص الجمركي اليمني</span>
-              <h2>وسيط ووكيل جمركي معتمد لخدمة تجار ومستوردي شمال اليمن</h2>
+              <h2>وسيط ووكيل جمركي معتمد لخدمة التجار والمستوردين</h2>
               <p>
                 يمثّل{" "}
                 <strong>
@@ -322,7 +322,7 @@ export default function Home() {
                 والبضائع التجارية والسيارات والمعدات الثقيلة والمواد الغذائية
                 والطبية والإلكترونيات، مع التزام كامل بشفافية أسعار التخليص
                 الجمركي ودقة استخراج البيانات الجمركية والتصاريح والإعفاءات
-                وشهادات المنشأ لمناطق صنعاء والحديدة وذمار وإب وتعز وحجة وعمران.
+                وشهادات المنشأ لخدمة صنعاء والحديدة وذمار وإب وتعز وحجة وعمران.
               </p>
 
               <div className="aj-pillars-grid">
@@ -342,7 +342,7 @@ export default function Home() {
               <div className="aj-about-photo-card">
                 <Image
                   src="/images/customs-containers-hub.jpg"
-                  alt="ساحة حاويات ولوجستيات للتخليص الجمركي في شمال اليمن"
+                  alt="ساحة حاويات ولوجستيات للتخليص الجمركي - المخلّص الجمركي اليمني"
                   fill
                   sizes="(max-width: 960px) 100vw, 44vw"
                   className="aj-about-img"
@@ -352,12 +352,12 @@ export default function Home() {
                 <div className="aj-about-stamp">
                   <div className="aj-about-stamp-top">
                     <PinIcon />
-                    <span>ذمار • صنعاء • الحديدة • شمال اليمن</span>
+                    <span>ذمار • صنعاء • الحديدة • إب • تعز • عمران</span>
                   </div>
                   <strong>المخلّص الجمركي اليمني</strong>
                   <p>
                     Yemen Customs Broker • وسيط ووكيل ومعقّب جمركي معتمد لإنهاء
-                    معاملات التخليص الجمركي واللوجستي في شمال اليمن بثقة ووضوح.
+                    معاملات التخليص الجمركي واللوجستي بثقة ووضوح.
                   </p>
                 </div>
               </div>
@@ -370,7 +370,7 @@ export default function Home() {
           <div className="aj-container aj-faq-layout">
             <div className="aj-faq-sidebar">
               <span className="aj-section-kicker">دليل المستوردين والتجار</span>
-              <h2>الأسئلة الشائعة حول التخليص الجمركي في شمال اليمن</h2>
+              <h2>الأسئلة الشائعة حول التخليص والجمارك اليمنية</h2>
               <p>
                 إجابات واضحة حول اختيار أفضل مخلص جمركي معتمد، وحساب الرسوم
                 والتعرفة الجمركية، وأسعار التخليص الجمركي، وتخليص الشحنات عبر
@@ -378,7 +378,7 @@ export default function Home() {
               </p>
               <a
                 href={`${WHATSAPP_URL}?text=${encodeURIComponent(
-                  "السلام عليكم المخلّص الجمركي اليمني، لدي استفسار حول إجراءات ورسوم التخليص الجمركي في شمال اليمن."
+                  "السلام عليكم المخلّص الجمركي اليمني، لدي استفسار حول إجراءات ورسوم التخليص الجمركي."
                 )}`}
                 target="_blank"
                 rel="noreferrer"
@@ -438,7 +438,7 @@ export default function Home() {
                   </div>
                   <div>
                     <span>نطاق الخدمات الجمركية</span>
-                    <strong>شمال اليمن – ذمار، صنعاء، الحديدة، إب، تعز، عمران، حجة</strong>
+                    <strong>ذمار، صنعاء، الحديدة، إب، تعز، حجة، عمران</strong>
                   </div>
                 </div>
               </div>
@@ -448,16 +448,16 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 8.5 Complete Northern Yemen Subpages Directory */}
+        {/* 8.5 Complete Subpages Directory */}
         <section className="aj-section aj-section-white aj-directory-band" id="directory">
           <div className="aj-container">
             <div className="aj-section-head aj-head-center">
               <span className="aj-section-kicker">الأدلة والصفحات التفصيلية</span>
-              <h2>صفحات الموانئ والمطار والمراكز الجمركية والخدمات في شمال اليمن</h2>
+              <h2>صفحات الموانئ ومطار صنعاء والمراكز الجمركية والخدمات</h2>
               <p>
-                انتقل مباشرةً إلى الصفحة التفصيلية لأي ميناء أو مطار أو مركز جمركي
-                في شمال اليمن أو أي خدمة جمركية لمعرفة المستندات والرسوم والتعرفة
-                وخطوات التخليص.
+                انتقل مباشرةً إلى الصفحة التفصيلية لميناء الحديدة أو ميناء الصليف
+                أو مطار صنعاء الدولي أو جمارك ذمار وعفار ودمت والراهدة والحزم أو
+                أي خدمة جمركية لمعرفة المستندات والرسوم وخطوات التخليص.
               </p>
             </div>
 
@@ -477,7 +477,7 @@ export default function Home() {
               </div>
 
               <div className="aj-directory-col">
-                <h3>المراكز والمنافذ الجمركية في شمال اليمن</h3>
+                <h3>المراكز والمنافذ الجمركية</h3>
                 <ul>
                   {centerPages.map((item) => (
                     <li key={item.slug}>
@@ -532,7 +532,7 @@ export default function Home() {
                 المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية — وسيط
                 ووكيل ومعقّب جمركي معتمد لإنهاء معاملات التخليص الجمركي والاستيراد
                 والتصدير والنقل اللوجستي عبر ميناء الحديدة وميناء الصليف ومطار
-                صنعاء الدولي والمراكز الجمركية في شمال اليمن.
+                صنعاء الدولي وجمارك ذمار وعفار ودمت والراهدة والحزم.
               </p>
             </div>
 
@@ -548,7 +548,7 @@ export default function Home() {
             </div>
 
             <div>
-              <h3 className="aj-footer-title">موانئ ومراكز شمال اليمن</h3>
+              <h3 className="aj-footer-title">الموانئ والمراكز</h3>
               <ul className="aj-footer-list">
                 <li>
                   <Link href="/hodeidah-port">التخليص الجمركي في ميناء الحديدة</Link>
@@ -574,7 +574,7 @@ export default function Home() {
             <div>
               <h3 className="aj-footer-title">التواصل المباشر</h3>
               <ul className="aj-footer-list">
-                <li>ذمار – شمال اليمن</li>
+                <li>ذمار • صنعاء • الحديدة</li>
                 <li>
                   <a href={TELEPHONE_URL} dir="ltr" className="aj-footer-mono">
                     {PHONE_DISPLAY}
@@ -597,7 +597,7 @@ export default function Home() {
               © {new Date().getFullYear()} المخلّص الجمركي اليمني (Yemen Customs
               Broker). جميع الحقوق محفوظة.
             </span>
-            <span>تخليص جمركي شمال اليمن • ميناء الحديدة والصليف • مطار صنعاء • ذمار وعفار ودمت والراهدة والحزم</span>
+            <span>ميناء الحديدة والصليف • مطار صنعاء • ذمار وعفار ودمت والراهدة والحزم</span>
           </div>
         </div>
       </footer>

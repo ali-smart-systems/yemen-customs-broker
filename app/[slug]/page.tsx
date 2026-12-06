@@ -456,12 +456,12 @@ export default async function CustomsSubpage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Full Northern Yemen Subpages Directory Strip */}
+        {/* Full Subpages Directory Strip */}
         <section className="aj-section aj-section-white aj-directory-band">
           <div className="aj-container">
             <div className="aj-section-head aj-head-center">
               <span className="aj-section-kicker">دليل صفحات المخلّص الجمركي اليمني</span>
-              <h2>صفحات الموانئ والمطار والمراكز الجمركية في شمال اليمن</h2>
+              <h2>صفحات الموانئ ومطار صنعاء والمراكز الجمركية والخدمات</h2>
             </div>
 
             <div className="aj-directory-columns">
@@ -483,7 +483,7 @@ export default async function CustomsSubpage({ params }: PageProps) {
               </div>
 
               <div className="aj-directory-col">
-                <h3>المراكز والمنافذ الجمركية في شمال اليمن</h3>
+                <h3>المراكز والمنافذ الجمركية</h3>
                 <ul>
                   {centers.map((item) => (
                     <li key={item.slug}>
@@ -543,8 +543,8 @@ export default async function CustomsSubpage({ params }: PageProps) {
               <p>
                 المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية — وسيط
                 ووكيل ومعقّب جمركي معتمد لإنهاء معاملات التخليص الجمركي عبر ميناء
-                الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية في شمال
-                اليمن.
+                الحديدة وميناء الصليف ومطار صنعاء الدولي وجمارك ذمار وعفار ودمت
+                والراهدة والحزم.
               </p>
             </div>
 
@@ -582,7 +582,7 @@ export default async function CustomsSubpage({ params }: PageProps) {
             <div>
               <h3 className="aj-footer-title">التواصل المباشر</h3>
               <ul className="aj-footer-list">
-                <li>ذمار – شمال اليمن</li>
+                <li>ذمار • صنعاء • الحديدة</li>
                 <li>
                   <a href={TELEPHONE_URL} dir="ltr" className="aj-footer-mono">
                     {PHONE_DISPLAY}
