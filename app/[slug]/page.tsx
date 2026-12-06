@@ -131,8 +131,8 @@ export default async function CustomsSubpage({ params }: PageProps) {
     .map((s) => getSubpageBySlug(s))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
 
-  const seaports = getSubpagesByCategory("seaport");
-  const landAir = getSubpagesByCategory("land-air");
+  const portsAir = getSubpagesByCategory("ports-air");
+  const centers = getSubpagesByCategory("centers");
   const services = getSubpagesByCategory("service");
 
   const jsonLd = {
@@ -456,19 +456,19 @@ export default async function CustomsSubpage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Full Subpages Directory Strip */}
+        {/* Full Northern Yemen Subpages Directory Strip */}
         <section className="aj-section aj-section-white aj-directory-band">
           <div className="aj-container">
             <div className="aj-section-head aj-head-center">
               <span className="aj-section-kicker">دليل صفحات المخلّص الجمركي اليمني</span>
-              <h2>تصفّح كافة صفحات الموانئ والمنافذ والمطارات والخدمات</h2>
+              <h2>صفحات الموانئ والمطار والمراكز الجمركية في شمال اليمن</h2>
             </div>
 
             <div className="aj-directory-columns">
               <div className="aj-directory-col">
-                <h3>الموانئ البحرية اليمنية</h3>
+                <h3>الموانئ البحرية والشحن الجوي</h3>
                 <ul>
-                  {seaports.map((item) => (
+                  {portsAir.map((item) => (
                     <li key={item.slug}>
                       <Link
                         href={`/${item.slug}`}
@@ -483,9 +483,9 @@ export default async function CustomsSubpage({ params }: PageProps) {
               </div>
 
               <div className="aj-directory-col">
-                <h3>المنافذ البرية والمطارات الدولية</h3>
+                <h3>المراكز والمنافذ الجمركية في شمال اليمن</h3>
                 <ul>
-                  {landAir.map((item) => (
+                  {centers.map((item) => (
                     <li key={item.slug}>
                       <Link
                         href={`/${item.slug}`}
@@ -542,19 +542,29 @@ export default async function CustomsSubpage({ params }: PageProps) {
               </Link>
               <p>
                 المخلّص الجمركي اليمني للتخليص الجمركي والخدمات اللوجستية — وسيط
-                ووكيل ومعقّب جمركي معتمد لإنهاء معاملات التخليص الجمركي عبر كافة
-                موانئ ومنافذ ومطارات اليمن.
+                ووكيل ومعقّب جمركي معتمد لإنهاء معاملات التخليص الجمركي عبر ميناء
+                الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية في شمال
+                اليمن.
               </p>
             </div>
 
             <div>
-              <h3 className="aj-footer-title">الموانئ البحرية</h3>
+              <h3 className="aj-footer-title">الموانئ والمراكز</h3>
               <ul className="aj-footer-list">
-                {seaports.map((item) => (
-                  <li key={`f-${item.slug}`}>
+                {portsAir.map((item) => (
+                  <li key={`fp-${item.slug}`}>
                     <Link href={`/${item.slug}`}>{item.shortTitle}</Link>
                   </li>
                 ))}
+                <li>
+                  <Link href="/dhamar-customs">جمارك ذمار</Link> •{" "}
+                  <Link href="/afar-customs">منفذ عفار</Link>
+                </li>
+                <li>
+                  <Link href="/damt-customs">منفذ دمت</Link> •{" "}
+                  <Link href="/raheda-customs">منفذ الراهدة</Link> •{" "}
+                  <Link href="/hazm-customs">جمارك الحزم</Link>
+                </li>
               </ul>
             </div>
 
@@ -572,7 +582,7 @@ export default async function CustomsSubpage({ params }: PageProps) {
             <div>
               <h3 className="aj-footer-title">التواصل المباشر</h3>
               <ul className="aj-footer-list">
-                <li>الجمهورية اليمنية • ذمار</li>
+                <li>ذمار – شمال اليمن</li>
                 <li>
                   <a href={TELEPHONE_URL} dir="ltr" className="aj-footer-mono">
                     {PHONE_DISPLAY}
